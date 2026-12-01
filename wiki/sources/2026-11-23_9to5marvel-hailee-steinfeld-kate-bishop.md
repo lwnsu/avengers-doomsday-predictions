@@ -1,0 +1,27 @@
+---
+type: source
+topic: avengers-doomsday
+kind: cast-news
+publisher: 9to5Marvel; Variety; ComingSoon
+published: 2026-11-23
+url: https://www.9to5marvel.com/hailee-steinfeld-confirmed-avengers-doomsday-kate-bishop/
+raw: raw/avengers-doomsday/production/2026-11-23_9to5marvel-hailee-steinfeld-kate-bishop.md
+grade: OFFICIAL
+updated: 2026-11-23
+---
+# Hailee Steinfeld confirmed as Kate Bishop (November 22, 2026)
+
+Marvel's latest official cast addition, made 26 days before release with a callback to the 2025 chair livestream.
+
+## Key takeaways
+- A Marvel and Disney Animation Instagram reel shows Steinfeld, at a *Hexed* press event, receiving a Doomsday chair ([[kate-bishop]], [[marketing-timeline]]).
+- The caption says she "returns in Avengers: Doomsday" ([[cast-ledger]]).
+- On September 29 she told Fallon she had "no idea" whether she was in it; outlets read that as a non-denial.
+- ComingSoon frames her as Hawkeye's replacement, after Renner said he isn't in the film.
+- With Cassie Lang also in, commentators float a Young Avengers or *Children's Crusade* angle. That is speculation ([[scott-and-cassie-lang]], [[childrens-crusade]], [[scarlet-witch]]).
+
+## Reliability
+Official Marvel social-media material, reported by Variety ([[2026-10-13_casting-denials-renner-jackson]], [[2026-04-17_popverse-cinemacon-newton-holloway]]).
+
+## Related
+- [[kate-bishop]] · [[cameo-watch]] · [[stolen-lives]]

@@ -1,0 +1,28 @@
+---
+type: source
+topic: avengers-doomsday
+kind: interview
+publisher: Collider (Adam Blevins, Steven Weintraub); JustJared; GeekTyrant; ET
+published: 2026-07-27
+url: https://collider.com/avengers-doomsday-doctor-doom-namor-no-scenes-confirmed-tenoch-huerta/
+raw: raw/avengers-doomsday/production/2026-07-27_collider-huerta-namor-no-doom-scenes.md
+grade: CONFIRMED
+updated: 2026-11-23
+---
+# Huerta: Namor has no direct scenes with Doom (plus other cast filming notes)
+
+An SDCC 2026 exclusive with Tenoch Huerta, bundled with other cast filming anecdotes.
+
+## Key takeaways
+- Huerta says Namor and Doom "don't have direct interaction in this part of the story" ([[wakanda-and-talokan]], [[doctor-doom]]).
+- He says the [[avengers-secret-wars]] script isn't done. The Russos said filming would start "soon".
+- With "twentysomething characters", each role is smaller. His agents were told only hours before the livestream ([[cast-ledger]]).
+- Simu Liu was starstruck by McKellen and Stewart ([[shang-chi]], [[x-men-10005]]).
+- Mackie called the set "like summer camp" and said Bettany was "next door shooting his show" ([[sam-wilson]], [[visionquest]]).
+- Pullman: "every character has their moment"; the film is not a cameo fest ([[new-avengers]]).
+
+## Reliability
+Cast are on record with established outlets. Mackie's Bettany clarification is consistent with Bettany's Secret Wars casting ([[2025-01-22_casting-denials-cumberbatch-johansson-olsen-holland]]).
+
+## Related
+- [[character-fates]] · [[2025-05-27_comicbook-bahrain-mbaku-shuri-set-photo]]

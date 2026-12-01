@@ -1,0 +1,25 @@
+---
+type: entity
+topic: avengers-doomsday
+tags: [leaker]
+reliability: low-medium
+updated: 2026-11-23
+---
+# MAJESTIC_ucm (X)
+
+X scooper and aggregator cited in ComingSoon/SuperHeroHype rumor roundups. Also relayed 4chan material.
+
+## Track record
+- Oct 2025: cited for a 4chan "two climactic battles" leak (616 vs 838 heroes in New York; unresolved).
+
+## Doomsday claims
+| Date | Claim | Status | Source page |
+|---|---|---|---|
+| 2026-03-10 | Olsen, Larson and Parris return for re-recordings | VALIDATED-leaning (Wanda); others OPEN | [[2026-08-28_reshoots-and-additions-timeline]] |
+| 2026-03 | "No survivors" but Doom, who drains Loki and builds Battleworld | OPEN | [[2026-03-24_ending-and-character-fate-rumors]] |
+
+## Assessment
+Echoes the dominant outline and adds little that is independently checkable. The early Wanda call looks better since the VisionQuest tag.
+
+## Related
+- [[leaker-reliability]] · [[leak-digest]] · [[battleworld]] · [[scarlet-witch]] · [[character-fates]]
