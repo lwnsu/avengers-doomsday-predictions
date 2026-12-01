@@ -14,14 +14,14 @@ updated: 2026-11-23
 Marvel's latest official cast addition, made 26 days before release with a callback to the 2025 chair livestream.
 
 ## Key takeaways
-- A Marvel and Disney Animation Instagram reel shows Steinfeld, at a *Hexed* press event, receiving a Doomsday chair ([[kate-bishop]], [[marketing-timeline]]).
-- The caption says she "returns in Avengers: Doomsday" ([[cast-ledger]]).
+- A Marvel and Disney Animation Instagram reel shows Steinfeld, at a *Hexed* press event, receiving a Doomsday chair ([Kate Bishop](../entities/kate-bishop.md), [Marketing timeline](../analyses/marketing-timeline.md)).
+- The caption says she "returns in Avengers: Doomsday" ([Cast ledger](../analyses/cast-ledger.md)).
 - On September 29 she told Fallon she had "no idea" whether she was in it; outlets read that as a non-denial.
 - ComingSoon frames her as Hawkeye's replacement, after Renner said he isn't in the film.
-- With Cassie Lang also in, commentators float a Young Avengers or *Children's Crusade* angle. That is speculation ([[scott-and-cassie-lang]], [[childrens-crusade]], [[scarlet-witch]]).
+- With Cassie Lang also in, commentators float a Young Avengers or *Children's Crusade* angle. That is speculation ([Scott and Cassie Lang](../entities/scott-and-cassie-lang.md), [The Children's Crusade](../concepts/childrens-crusade.md), [Scarlet Witch](../entities/scarlet-witch.md)).
 
 ## Reliability
-Official Marvel social-media material, reported by Variety ([[2026-10-13_casting-denials-renner-jackson]], [[2026-04-17_popverse-cinemacon-newton-holloway]]).
+Official Marvel social-media material, reported by Variety ([casting denials renner jackson, 2026-10-13](2026-10-13_casting-denials-renner-jackson.md), [popverse cinemacon newton holloway, 2026-04-17](2026-04-17_popverse-cinemacon-newton-holloway.md)).
 
 ## Related
-- [[kate-bishop]] · [[cameo-watch]] · [[stolen-lives]]
+- [Kate Bishop](../entities/kate-bishop.md) · [Cameo watch](../analyses/cameo-watch.md) · [Stolen lives](../concepts/stolen-lives.md)

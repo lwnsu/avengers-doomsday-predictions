@@ -12,9 +12,9 @@ sources: 40
 
 The wiki's best guess at the plot, written the day the final trailer came out, 25 days before release. It is built in three layers:
 
-1. **OFFICIAL facts.** These are the frame ([[marketing-timeline]], [[trailer-dialogue]]).
-2. **The u/dborn1 core leak** ([[leak-digest]] §1). It supplies the skeleton. Its most distinctive details were later confirmed by official material: Loki at the Rogers house, Steve's son, Steve with Mjolnir, the "stolen lives" motive.
-3. **Inference** from the comics ([[time-runs-out]], [[secret-wars-2015]]) and from Marvel's stated sequel plan ([[avengers-secret-wars]]).
+1. **OFFICIAL facts.** These are the frame ([Marketing timeline](marketing-timeline.md), [Trailer dialogue](trailer-dialogue.md)).
+2. **The u/dborn1 core leak** ([Leak digest](leak-digest.md) §1). It supplies the skeleton. Its most distinctive details were later confirmed by official material: Loki at the Rogers house, Steve's son, Steve with Mjolnir, the "stolen lives" motive.
+3. **Inference** from the comics ([Time Runs Out](../concepts/time-runs-out.md), [Secret Wars (2015)](../concepts/secret-wars-2015.md)) and from Marvel's stated sequel plan ([Avengers: Secret Wars](../entities/avengers-secret-wars.md)).
 
 The forecasts in §4 are the scorable part. Do not edit them after 2026-11-23. Add a dated revision section instead.
 
@@ -23,12 +23,12 @@ The forecasts in §4 are the scorable part. Do not edit them after 2026-11-23. A
 ## 1. One-paragraph answer
 
 **Doomsday is Marvel's "Time Runs Out".**
-- The multiverse is dying in a cascade of [[incursions]]. The cascade was set off, in part, by the Avengers' own rule-breaking happy endings, above all Steve Rogers' secret life with Peggy, which Loki hid in another universe.
+- The multiverse is dying in a cascade of [Incursions](../concepts/incursions.md). The cascade was set off, in part, by the Avengers' own rule-breaking happy endings, above all Steve Rogers' secret life with Peggy, which Loki hid in another universe.
 - On Earth-828, Victor von Doom was a brilliant, kind man until the collapse took his child (and probably his wife).
 - Doom concludes that the heroes have "lived stolen lives". He collects the most powerful beings he can reach (Franklin, Hulk, Wanda, Loki's power over the timelines, a court of masked witches, and probably Doctor Strange) and lets the multiverse die on purpose, so he can rebuild it as his own.
 - The Fantastic Four bring Steve back. Thor rallies Sam's Avengers, the New Avengers, Wakanda and Talokan, and after a bitter clash the Fox X-Men join too.
 - Doom breaks them one by one. He beats Thor, takes Loki's power, and punishes Steve by taking his son.
-- **The film ends with Doom winning**: the last incursion hits, existence collapses, and Doom remakes the fragments into **[[battleworld]]**, ruling as god-emperor over heroes who don't remember their old lives. A credits scene shows the few who *do* remember. That sets up a different-genre *Secret Wars* in which Reed and Franklin rebuild one universe.
+- **The film ends with Doom winning**: the last incursion hits, existence collapses, and Doom remakes the fragments into **[Battleworld](../concepts/battleworld.md)**, ruling as god-emperor over heroes who don't remember their old lives. A credits scene shows the few who *do* remember. That sets up a different-genre *Secret Wars* in which Reed and Franklin rebuild one universe.
 
 ---
 
@@ -37,27 +37,27 @@ The forecasts in §4 are the scorable part. Do not edit them after 2026-11-23. A
 Confidence tags: 🟢 high (≥70%) · 🟡 medium (40–70%) · 🔴 low (<40%, included because it is the best available guess).
 
 ### Cold open
-- 🟡 An **incursion in progress**: Earth-10005 (the Fox X-Men) destroys another Earth to survive, very likely Tobey Maguire's, with Wolverine involved ([[2026-08-18_tobey-vs-wolverine-set-photo-opening-scene]]). This is the TVA scene from [[endgame-encore]] (10005 against 1127, missiles) seen from the ground. The two planets over a Chrysler-Building New York in the final trailer probably belong here (INFERENCE).
+- 🟡 An **incursion in progress**: Earth-10005 (the Fox X-Men) destroys another Earth to survive, very likely Tobey Maguire's, with Wolverine involved ([tobey vs wolverine set photo opening scene, 2026-08-18](../sources/2026-08-18_tobey-vs-wolverine-set-photo-opening-scene.md)). This is the TVA scene from [Endgame: Encore](../entities/endgame-encore.md) (10005 against 1127, missiles) seen from the ground. The two planets over a Chrysler-Building New York in the final trailer probably belong here (INFERENCE).
 - 🔴 Tobey and Wolverine appear to die, and both turn out to survive.
 
 ### Act 1: the stolen life
-- 🟢 "One beat past" *Endgame*: [[loki]], not yet on his throne, warns Steve and Peggy that the TVA will prune their branch, and relocates them ([[2026-09-25_endgame-encore-bridge-scenes]]).
-- 🟡 They are relocated **to Earth-828**, "witness-protection style". The 1960s bungalow set and the retro aesthetic fit ([[set-photo-catalog]], [[theory-ranking]] B2).
-- 🟢 A decade or more later, Steve has a teenage son who doesn't know who he was ([[2026-11-23_final-trailer]]).
-- 🟢 Doom visits [[franklin-richards]] (the *First Steps* tag happens at this same point in time). 🟡 At first Doom presents himself to Reed and Sue as a warning voice, even an ally, against the incursions. That fits Sue's "I did not realize that he was broken" and Feige's Kang-era plan for Doom to emerge "midway".
+- 🟢 "One beat past" *Endgame*: [Loki](../entities/loki.md), not yet on his throne, warns Steve and Peggy that the TVA will prune their branch, and relocates them ([endgame encore bridge scenes, 2026-09-25](../sources/2026-09-25_endgame-encore-bridge-scenes.md)).
+- 🟡 They are relocated **to Earth-828**, "witness-protection style". The 1960s bungalow set and the retro aesthetic fit ([Set photo catalog](set-photo-catalog.md), [Theory ranking](theory-ranking.md) B2).
+- 🟢 A decade or more later, Steve has a teenage son who doesn't know who he was ([final trailer, 2026-11-23](../sources/2026-11-23_final-trailer.md)).
+- 🟢 Doom visits [Franklin Richards](../entities/franklin-richards.md) (the *First Steps* tag happens at this same point in time). 🟡 At first Doom presents himself to Reed and Sue as a warning voice, even an ally, against the incursions. That fits Sue's "I did not realize that he was broken" and Feige's Kang-era plan for Doom to emerge "midway".
 - 🟢 The FF track down Steve, who is a man that shouldn't exist on their Earth, and recruit him. His son learns the truth: "There were six of us."
-- 🟢 The FF ship crosses to Earth-616 and docks at the New Avengers' tower, 14 months after *Thunderbolts\** ([[thunderbolts]]). Steve and Bucky reunite. Sam is wary. Thor, who has lived through Thanos, rallies the teams. Sue briefs everyone on who Victor used to be ([[2026-08-15_d23-special-look]]).
-- 🟢 In parallel, Doom "collects" [[bruce-banner]] and revives [[scarlet-witch]]: power sources, not soldiers.
+- 🟢 The FF ship crosses to Earth-616 and docks at the New Avengers' tower, 14 months after *Thunderbolts\** ([Thunderbolts\*](../entities/thunderbolts.md)). Steve and Bucky reunite. Sam is wary. Thor, who has lived through Thanos, rallies the teams. Sue briefs everyone on who Victor used to be ([d23 special look, 2026-08-15](../sources/2026-08-15_d23-special-look.md)).
+- 🟢 In parallel, Doom "collects" [Bruce Banner](../entities/bruce-banner.md) and revives [Scarlet Witch](../entities/scarlet-witch.md): power sources, not soldiers.
 
 ### Act 2: worlds at war
-- 🟡 A plan to keep the universes apart (the leak's "cannons"), with Reed's science and the TVA's knowledge. The heroes split up ([[theory-ranking]] C3):
+- 🟡 A plan to keep the universes apart (the leak's "cannons"), with Reed's science and the TVA's knowledge. The heroes split up ([Theory ranking](theory-ranking.md) C3):
   - **Strike team to Earth-10005:** Sam, Steve, Thor, Shang-Chi, Yelena, Reed and others.
-  - **Home defence on 616:** the rest of the FF, the New Avengers, Wakanda and Talokan. Namor's throne and Sue holding back the ocean belong to this thread ([[wakanda-and-talokan]]).
-- 🟢 On 10005 the X-Men treat the newcomers as an incursion threat. Fights follow: Sam vs Cyclops, Shang-Chi vs Gambit, Yelena vs Mystique ([[x-men-10005]]). 🟡 The X-Men's Earth has survived by destroying other Earths, so they act as the Illuminati of this story ([[time-runs-out]]).
+  - **Home defence on 616:** the rest of the FF, the New Avengers, Wakanda and Talokan. Namor's throne and Sue holding back the ocean belong to this thread ([Wakanda and Talokan](../entities/wakanda-and-talokan.md)).
+- 🟢 On 10005 the X-Men treat the newcomers as an incursion threat. Fights follow: Sam vs Cyclops, Shang-Chi vs Gambit, Yelena vs Mystique ([X-Men (Earth-10005)](../entities/x-men-10005.md)). 🟡 The X-Men's Earth has survived by destroying other Earths, so they act as the Illuminati of this story ([Time Runs Out](../concepts/time-runs-out.md)).
 - 🟢 Doom attacks the X-Mansion and raises an army of Sentinels: "Let's get started." Thor fights Doom on the ruined grounds and loses badly (Stormbreaker caught with two fingers). Steve calls Mjolnir and knocks Doom out of a ship. Cyclops calls "To me, my X-Men!" and the three teams fight as one for the first time.
-- 🟢 Thor, beaten, prays in the forest and rises with **yellow lightning** (the Odinforce) ([[thor]]).
-- 🟡 Steve and Thor use Loki's TVA card and find the **TVA massacred**: Loki dead or gutted, his power over the timelines stolen ([[loki]], [[tva]]). The PG-13 rating's first-ever "bloody images" for an Avengers film fits ([[2026-11-18_mpa-rating]]).
-- 🟡 **The reveal.** The branch Loki made for Steve, a misplaced man in a world that never had him, helped trigger Earth-828's collapse, and that killed Doom's child. Doom's grievance is literal: "All of you have lived stolen lives. Now you must give them back." Reed: "Victor, did you do this?!" ([[stolen-lives]])
+- 🟢 Thor, beaten, prays in the forest and rises with **yellow lightning** (the Odinforce) ([Thor](../entities/thor.md)).
+- 🟡 Steve and Thor use Loki's TVA card and find the **TVA massacred**: Loki dead or gutted, his power over the timelines stolen ([Loki](../entities/loki.md), [TVA](../entities/tva.md)). The PG-13 rating's first-ever "bloody images" for an Avengers film fits ([mpa rating, 2026-11-18](../sources/2026-11-18_mpa-rating.md)).
+- 🟡 **The reveal.** The branch Loki made for Steve, a misplaced man in a world that never had him, helped trigger Earth-828's collapse, and that killed Doom's child. Doom's grievance is literal: "All of you have lived stolen lives. Now you must give them back." Reed: "Victor, did you do this?!" ([Stolen lives](../concepts/stolen-lives.md))
 - 🟡 Doom takes back a life from Steve. **Every plot leak says he kills Steve's son in front of him.** A witch impersonating Peggy may be part of the trap. This is the "brutal" arc Evans described.
 
 ### Act 3: Doomsday
@@ -69,7 +69,7 @@ Confidence tags: 🟢 high (≥70%) · 🟡 medium (40–70%) · 🔴 low (<40%,
 
 ### Credits
 - 🟢 At least one scene, serious in tone. 🟡 Two scenes.
-- 🟡 The likeliest content: people who **remember** the old world (Tobey and Wolverine, and/or Wanda gathering heroes), which is the seed of the *Secret Wars* resistance ([[2026-10-16_post-credits-and-cameo-rumors]]).
+- 🟡 The likeliest content: people who **remember** the old world (Tobey and Wolverine, and/or Wanda gathering heroes), which is the seed of the *Secret Wars* resistance ([post credits and cameo rumors, 2026-10-16](../sources/2026-10-16_post-credits-and-cameo-rumors.md)).
 
 ---
 
@@ -82,7 +82,7 @@ Confidence tags: 🟢 high (≥70%) · 🟡 medium (40–70%) · 🔴 low (<40%,
 | **C.** A pyrrhic victory for the heroes: an incursion is stopped, Doom escapes or is wounded, and he keeps the power | 20% |
 | **D.** Something else (e.g. the heroes win clearly and Secret Wars starts a new threat) | 10% |
 
-Reasoning: Mackie promises a "cliffhanger". Feige calls Secret Wars a different genre about "beginnings". Hickman consulted. Every credible leak ends on Battleworld. The film was shot without a locked ending, so a late change toward C is the main risk ([[production-timeline]]).
+Reasoning: Mackie promises a "cliffhanger". Feige calls Secret Wars a different genre about "beginnings". Hickman consulted. Every credible leak ends on Battleworld. The film was shot without a locked ending, so a late change toward C is the main risk ([Production timeline](production-timeline.md)).
 
 ---
 
@@ -118,7 +118,7 @@ Resolve after release. Score each item hit = 1 / miss = 0, then compute the Brie
 | 19 | Battleworld, or a clearly named single remade world ruled by Doom, is shown (including in the credits) | 0.50 |
 | 20 | Heroes appear with altered memories or new lives in Doom's world | 0.40 |
 
-### Fates (see [[character-fates]])
+### Fates (see [Character fates](character-fates.md))
 | # | Forecast | P |
 |---|---|---|
 | 21 | Loki dies or is depowered | 0.70 |
@@ -132,7 +132,7 @@ Resolve after release. Score each item hit = 1 / miss = 0, then compute the Brie
 | 29 | Doom dies | 0.03 |
 | 30 | Sam ends the film as Captain America, with no handover back to Steve | 0.85 |
 
-### Cameos and appearances (see [[cameo-watch]])
+### Cameos and appearances (see [Cameo watch](cameo-watch.md))
 | # | Forecast | P |
 |---|---|---|
 | 31 | Wanda appears in the film, credits included | 0.85 |
@@ -166,7 +166,7 @@ Resolve after release. Score each item hit = 1 / miss = 0, then compute the Brie
 - **If the reshoots reworked the ending toward C,** the late test-screening language should change ("satisfying", "triumphant"), and 18–19 would come down.
 
 ## 6. Resolution
-*(To fill in after 2026-12-18: hit/miss per item, Brier = mean((p − outcome)²), notes on which sources predicted best, and an update to [[leaker-reliability]].)*
+*(To fill in after 2026-12-18: hit/miss per item, Brier = mean((p − outcome)²), notes on which sources predicted best, and an update to [Leaker reliability](leaker-reliability.md).)*
 
 ## Related
-- [[avengers-doomsday]] · [[theory-ranking]] · [[open-questions]] · [[character-fates]] · [[cameo-watch]]
+- [Avengers: Doomsday](../topics/avengers-doomsday.md) · [Theory ranking](theory-ranking.md) · [Open questions](open-questions.md) · [Character fates](character-fates.md) · [Cameo watch](cameo-watch.md)

@@ -14,13 +14,13 @@ updated: 2026-11-23
 The first reported Doomsday set imagery. It shows large dug craters at a UK backlot during pre-photography, before principal photography began on April 28, 2025.
 
 ## Key takeaways
-- @UnBoxPHD posted photos of big meteor-style craters, too substantial to be only for wide shots ([[set-photo-catalog]]).
-- The outlet speculates the debris comes from an incursion, with pieces of another world crashing to Earth ([[incursions]]).
-- Later drone footage tied the same space to an X-Mansion-style courtyard ([[x-men-10005]]).
-- The outlet speculates heroes gather here to fight Doom ([[doctor-doom]]).
+- @UnBoxPHD posted photos of big meteor-style craters, too substantial to be only for wide shots ([Set photo catalog](../analyses/set-photo-catalog.md)).
+- The outlet speculates the debris comes from an incursion, with pieces of another world crashing to Earth ([Incursions](../concepts/incursions.md)).
+- Later drone footage tied the same space to an X-Mansion-style courtyard ([X-Men (Earth-10005)](../entities/x-men-10005.md)).
+- The outlet speculates heroes gather here to fight Doom ([Doctor Doom](../entities/doctor-doom.md)).
 
 ## Reliability
-The photos themselves count as evidence. The incursion reading is the outlet's speculation. The location was later identified more precisely by drone video and the Sentinel leak ([[2025-04-09_gamingbible-leaked-drone-video-x-mansion-craters]], [[2025-05-15_slashfilm-x-mansion-sentinel-leak]]).
+The photos themselves count as evidence. The incursion reading is the outlet's speculation. The location was later identified more precisely by drone video and the Sentinel leak ([gamingbible leaked drone video x mansion craters, 2025-04-09](2025-04-09_gamingbible-leaked-drone-video-x-mansion-craters.md), [slashfilm x mansion sentinel leak, 2025-05-15](2025-05-15_slashfilm-x-mansion-sentinel-leak.md)).
 
 ## Related
-- [[set-photo-catalog]] · [[production-timeline]] · [[leak-digest]]
+- [Set photo catalog](../analyses/set-photo-catalog.md) · [Production timeline](../analyses/production-timeline.md) · [Leak digest](../analyses/leak-digest.md)

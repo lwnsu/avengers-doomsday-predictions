@@ -14,13 +14,13 @@ updated: 2026-11-23
 Obituary coverage. Doomsday becomes Stewart's last on-screen role, as Charles Xavier.
 
 ## Key takeaways
-- Stewart died on October 28, 2026, aged 86, after Alzheimer's and Lewy body dementia ([[x-men-10005]]).
-- Doomsday (December 18, 2026) is his final on-screen performance as Xavier, a role announced in the March 2025 livestream ([[cast-ledger]]).
-- His costume is a grey jacket with a black-and-red X, from the *New X-Men* comics design. The trailer shows him clasping hands with Magneto ([[trailer-dialogue]]).
-- No further reshoots with Stewart were possible after mid-2026. Whether he shot anything for [[avengers-secret-wars]] is unknown ([[open-questions]]).
+- Stewart died on October 28, 2026, aged 86, after Alzheimer's and Lewy body dementia ([X-Men (Earth-10005)](../entities/x-men-10005.md)).
+- Doomsday (December 18, 2026) is his final on-screen performance as Xavier, a role announced in the March 2025 livestream ([Cast ledger](../analyses/cast-ledger.md)).
+- His costume is a grey jacket with a black-and-red X, from the *New X-Men* comics design. The trailer shows him clasping hands with Magneto ([Trailer dialogue](../analyses/trailer-dialogue.md)).
+- No further reshoots with Stewart were possible after mid-2026. Whether he shot anything for [Avengers: Secret Wars](../entities/avengers-secret-wars.md) is unknown ([Open questions](../analyses/open-questions.md)).
 
 ## Reliability
-Several trades and networks report it. Deadline and Variety were paywalled to the fetcher, so facts come from multiple matching snippets ([[2026-11-23_wikipedia-avengers-doomsday-main-article]]).
+Several trades and networks report it. Deadline and Variety were paywalled to the fetcher, so facts come from multiple matching snippets ([wikipedia avengers doomsday main article, 2026-11-23](2026-11-23_wikipedia-avengers-doomsday-main-article.md)).
 
 ## Related
-- [[x-men-10005]] · [[character-fates]]
+- [X-Men (Earth-10005)](../entities/x-men-10005.md) · [Character fates](../analyses/character-fates.md)

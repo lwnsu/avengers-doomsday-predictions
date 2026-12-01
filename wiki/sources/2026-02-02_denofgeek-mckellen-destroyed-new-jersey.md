@@ -14,14 +14,14 @@ updated: 2026-11-23
 In a Jake's Takes interview, Ian McKellen let slip a Magneto destruction set piece.
 
 ## Key takeaways
-- McKellen: "Though I did destroy New Jersey the other day", then added that he shouldn't have said it ([[x-men-10005]]).
-- This implies a large Magneto set piece in New Jersey. "The other day" may point to early-2026 additional photography; that is an inference ([[production-timeline]]).
+- McKellen: "Though I did destroy New Jersey the other day", then added that he shouldn't have said it ([X-Men (Earth-10005)](../entities/x-men-10005.md)).
+- This implies a large Magneto set piece in New Jersey. "The other day" may point to early-2026 additional photography; that is an inference ([Production timeline](../analyses/production-timeline.md)).
 - He contrasted the practical effects of 2000's *X-Men* with modern CGI.
-- He said he had assumed Magneto "was the villain" and was surprised by the character's popularity ([[character-fates]]).
-- Later trailers show Xavier and Magneto clasping hands ([[trailer-dialogue]]).
+- He said he had assumed Magneto "was the villain" and was surprised by the character's popularity ([Character fates](../analyses/character-fates.md)).
+- Later trailers show Xavier and Magneto clasping hands ([Trailer dialogue](../analyses/trailer-dialogue.md)).
 
 ## Reliability
-The actor is on record, though it was an offhand joke-slip, so the scale and context are uncertain ([[2025-08-07_thewrap-marsden-cyclops-homecoming]]).
+The actor is on record, though it was an offhand joke-slip, so the scale and context are uncertain ([thewrap marsden cyclops homecoming, 2025-08-07](2025-08-07_thewrap-marsden-cyclops-homecoming.md)).
 
 ## Related
-- [[x-men-10005]] · [[story-prediction]]
+- [X-Men (Earth-10005)](../entities/x-men-10005.md) · [Story prediction](../analyses/story-prediction.md)

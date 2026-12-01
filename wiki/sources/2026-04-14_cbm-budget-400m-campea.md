@@ -14,14 +14,14 @@ updated: 2026-11-23
 The only budget figure in circulation. It comes from John Campea's YouTube show and was amplified by fan sites.
 
 ## Key takeaways
-- Claim: about $400M production plus about $300M marketing, which would make it Disney/Marvel's most expensive film ([[leaker-john-campea]]).
-- That implies roughly $1–1.5B worldwide to break even. It is unclear whether reshoots are included ([[production-timeline]]).
+- Claim: about $400M production plus about $300M marketing, which would make it Disney/Marvel's most expensive film ([John Campea](../entities/leaker-john-campea.md)).
+- That implies roughly $1–1.5B worldwide to break even. It is unclear whether reshoots are included ([Production timeline](../analyses/production-timeline.md)).
 - Inflated derivatives circulated ("$700M total"), all based on the same claim.
-- Talent costs (Puck/THR, 2024): Russos about $40M and Downey about $50M per film ([[russo-brothers]], [[robert-downey-jr]]).
-- Comparison point: *Endgame* cost about $356–400M before marketing ([[avengers-endgame]]).
+- Talent costs (Puck/THR, 2024): Russos about $40M and Downey about $50M per film ([Russo brothers](../entities/russo-brothers.md), [Robert Downey Jr.](../entities/robert-downey-jr.md)).
+- Comparison point: *Endgame* cost about $356–400M before marketing ([Avengers: Endgame](../entities/avengers-endgame.md)).
 
 ## Reliability
-This is a single, non-trade source. No trade publication or UK filing found confirms it. The talent pay figures are separate trade reports ([[2024-07-27_sdcc-2024-rdj-doom-reveal]]).
+This is a single, non-trade source. No trade publication or UK filing found confirms it. The talent pay figures are separate trade reports ([sdcc 2024 rdj doom reveal, 2024-07-27](2024-07-27_sdcc-2024-rdj-doom-reveal.md)).
 
 ## Related
-- [[leaker-reliability]] · [[production-timeline]]
+- [Leaker reliability](../analyses/leaker-reliability.md) · [Production timeline](../analyses/production-timeline.md)

@@ -15,14 +15,14 @@ X scooper focused on casting, especially X-Men and Doomsday cameos.
 ## Doomsday claims
 | Date | Claim | Status | Source page |
 |---|---|---|---|
-| 2026-01-01 | Jean, Storm, Captain Marvel, Monica not in Doomsday; April shoot for actors unavailable earlier | OPEN | [[2026-08-28_reshoots-and-additions-timeline]] |
-| 2026-08-16 | Gambit has a pretty large role | VALIDATED-leaning (trailer prominence) | [[2026-10-16_post-credits-and-cameo-rumors]] |
-| 2026-09-22 | Extra filming was for the Latverian witches, not new characters | OPEN | [[2026-08-28_reshoots-and-additions-timeline]] |
-| 2026-09-24 | Banner not in Doomsday; Encore tag explains it | OPEN (conflicts with THR) | [[2026-09-23_endgame-encore-leaks-validated]] |
-| 2026-11-13 | Hulk is not a Doom acolyte; he was "taken off the board" | OPEN | [[2026-10-16_post-credits-and-cameo-rumors]] |
+| 2026-01-01 | Jean, Storm, Captain Marvel, Monica not in Doomsday; April shoot for actors unavailable earlier | OPEN | [reshoots and additions timeline, 2026-08-28](../sources/2026-08-28_reshoots-and-additions-timeline.md) |
+| 2026-08-16 | Gambit has a pretty large role | VALIDATED-leaning (trailer prominence) | [post credits and cameo rumors, 2026-10-16](../sources/2026-10-16_post-credits-and-cameo-rumors.md) |
+| 2026-09-22 | Extra filming was for the Latverian witches, not new characters | OPEN | [reshoots and additions timeline, 2026-08-28](../sources/2026-08-28_reshoots-and-additions-timeline.md) |
+| 2026-09-24 | Banner not in Doomsday; Encore tag explains it | OPEN (conflicts with THR) | [endgame encore leaks validated, 2026-09-23](../sources/2026-09-23_endgame-encore-leaks-validated.md) |
+| 2026-11-13 | Hulk is not a Doom acolyte; he was "taken off the board" | OPEN | [post credits and cameo rumors, 2026-10-16](../sources/2026-10-16_post-credits-and-cameo-rumors.md) |
 
 ## Assessment
 A focused casting scooper. His Hulk stance is now in open conflict with a THR report. Independent of the MTTSH/Richtman cluster.
 
 ## Related
-- [[leaker-reliability]] · [[leak-digest]] · [[cast-ledger]] · [[bruce-banner]] · [[x-men-10005]]
+- [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Cast ledger](../analyses/cast-ledger.md) · [Bruce Banner](bruce-banner.md) · [X-Men (Earth-10005)](x-men-10005.md)

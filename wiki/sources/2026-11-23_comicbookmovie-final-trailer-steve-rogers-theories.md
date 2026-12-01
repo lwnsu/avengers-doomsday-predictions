@@ -14,12 +14,12 @@ updated: 2026-11-23
 ComicBookMovie collects community reactions about whether Doomsday's Steve is really Steve.
 
 ## Key takeaways
-- "Worthy Loki" disguised as Steve (users DOOMSPEAKS and SupermanFanFan): Thor's tone toward "Steve" sounds off, and post–[[loki-season-2]] Loki could be worthy of Mjolnir ([[loki]], [[thor]], [[steve-rogers]]). **LOW**. Against: the trailer is built around Steve's real story ([[2026-11-23_comicbook-final-trailer-loki-theory-wrong]]). User Scarilian blames inconsistent writing instead.
-- Hydra-Cap or evil variant: a rumored memory wipe, characters defecting to Doom, Doom holding Steve's son ([[doctor-doom]], [[leak-digest]]). **LOW**. CBM itself rejects it.
-- "It's just the real Steve": the longer hair and leaner build explain the different look, and the plot frames his past choice as the cause (users TheVisionary25, DrReedRichards). **HIGH** ([[stolen-lives]]).
+- "Worthy Loki" disguised as Steve (users DOOMSPEAKS and SupermanFanFan): Thor's tone toward "Steve" sounds off, and post–[Loki season 2](../entities/loki-season-2.md) Loki could be worthy of Mjolnir ([Loki](../entities/loki.md), [Thor](../entities/thor.md), [Steve Rogers](../entities/steve-rogers.md)). **LOW**. Against: the trailer is built around Steve's real story ([comicbook final trailer loki theory wrong, 2026-11-23](2026-11-23_comicbook-final-trailer-loki-theory-wrong.md)). User Scarilian blames inconsistent writing instead.
+- Hydra-Cap or evil variant: a rumored memory wipe, characters defecting to Doom, Doom holding Steve's son ([Doctor Doom](../entities/doctor-doom.md), [Leak digest](../analyses/leak-digest.md)). **LOW**. CBM itself rejects it.
+- "It's just the real Steve": the longer hair and leaner build explain the different look, and the plot frames his past choice as the cause (users TheVisionary25, DrReedRichards). **HIGH** ([Stolen lives](../concepts/stolen-lives.md)).
 
 ## Reliability
 Comment-section speculation, so RUMOR. The "real Steve" reading matches the official trailer; the disguise and variant ideas are effectively debunked.
 
 ## Related
-- [[2026-11-23_avengerscountdown-reddit-final-trailer-theories]] · [[theory-ranking]] · [[trailer-dialogue]]
+- [avengerscountdown reddit final trailer theories, 2026-11-23](2026-11-23_avengerscountdown-reddit-final-trailer-theories.md) · [Theory ranking](../analyses/theory-ranking.md) · [Trailer dialogue](../analyses/trailer-dialogue.md)

@@ -14,20 +14,20 @@ updated: 2026-11-23
 An identity guide to the masked witches, written right after the VisionQuest stinger.
 
 ## Key takeaways
-- VisionQuest post-credits: Doom lifts the rubble off Wanda and says her power will be his ([[visionquest]], [[scarlet-witch]]).
-- Scarlet witch = Wanda ([[latverian-witches]]). **HIGH**.
-- Purple witch = Clea, which would explain why Strange cooperates with Doom, as in [[secret-wars-2015]] ([[doctor-strange]], [[2022-05-07_mom-clea-incursion-tease]]). **MEDIUM-LOW**.
+- VisionQuest post-credits: Doom lifts the rubble off Wanda and says her power will be his ([VisionQuest](../entities/visionquest.md), [Scarlet Witch](../entities/scarlet-witch.md)).
+- Scarlet witch = Wanda ([Latverian witches](../entities/latverian-witches.md)). **HIGH**.
+- Purple witch = Clea, which would explain why Strange cooperates with Doom, as in [Secret Wars (2015)](../concepts/secret-wars-2015.md) ([Doctor Strange](../entities/doctor-strange.md), [mom clea incursion tease, 2022-05-07](2022-05-07_mom-clea-incursion-tease.md)). **MEDIUM-LOW**.
 - Green witch candidates:
-  - Sylvie ([[loki]] side). **MEDIUM**.
-  - Cynthia von Doom ([[doom-comics-history]]). **LOW**.
+  - Sylvie ([Loki](../entities/loki.md) side). **MEDIUM**.
+  - Cynthia von Doom ([Doom in the comics](../concepts/doom-comics-history.md)). **LOW**.
   - Valeria (Doom's lost love, or Reed's daughter aged up). **LOW**.
-  - Sue Storm as Doom's "stolen" wife ([[fantastic-four]]). **LOW**.
+  - Sue Storm as Doom's "stolen" wife ([Fantastic Four](../entities/fantastic-four.md)). **LOW**.
 - A masked male figure with the witches may be Strange. **MEDIUM-HIGH**.
-- The witches may stand in for the Beyonders and Molecule Man as Doom's power sources, or serve a family motive ([[doctor-doom]], [[stolen-lives]]). **MEDIUM-HIGH** as a functional stand-in.
-- Doom also seems to target heroes' children, such as Steve's son and Love ([[steve-rogers]], [[thor]]). **MEDIUM-LOW**.
+- The witches may stand in for the Beyonders and Molecule Man as Doom's power sources, or serve a family motive ([Doctor Doom](../entities/doctor-doom.md), [Stolen lives](../concepts/stolen-lives.md)). **MEDIUM-HIGH** as a functional stand-in.
+- Doom also seems to target heroes' children, such as Steve's son and Love ([Steve Rogers](../entities/steve-rogers.md), [Thor](../entities/thor.md)). **MEDIUM-LOW**.
 
 ## Reliability
-The VisionQuest facts are OFFICIAL; the identities are speculation. Corroborated and extended by [[2026-11-12_comicbook-visionquest-witches-boris-strange]].
+The VisionQuest facts are OFFICIAL; the identities are speculation. Corroborated and extended by [comicbook visionquest witches boris strange, 2026-11-12](2026-11-12_comicbook-visionquest-witches-boris-strange.md).
 
 ## Related
-- [[cameo-watch]] · [[theory-ranking]] · [[2026-09-28_yahoo-doom-abducting-heroes-children-theory]]
+- [Cameo watch](../analyses/cameo-watch.md) · [Theory ranking](../analyses/theory-ranking.md) · [yahoo doom abducting heroes children theory, 2026-09-28](2026-09-28_yahoo-doom-abducting-heroes-children-theory.md)

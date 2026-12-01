@@ -14,13 +14,13 @@ updated: 2026-11-23
 Oscar nominee Sandra Hüller was revealed in October 2026 to have a secret cameo.
 
 ## Key takeaways
-- She was first spotted via her name on the film's British stunt register, reported by World of Reel on October 7, 2026 ([[cast-ledger]]).
-- The Hollywood Reporter then reported a cameo role; details "remain under wraps" ([[cameo-watch]]).
-- Speculation: a Latverian witch serving Doom, or Doom's mother in a flashback ([[latverian-witches]], [[doctor-doom]], [[doom-comics-history]]).
-- It is likely, but unestablished, that she shot during 2026 additional photography ([[production-timeline]]).
+- She was first spotted via her name on the film's British stunt register, reported by World of Reel on October 7, 2026 ([Cast ledger](../analyses/cast-ledger.md)).
+- The Hollywood Reporter then reported a cameo role; details "remain under wraps" ([Cameo watch](../analyses/cameo-watch.md)).
+- Speculation: a Latverian witch serving Doom, or Doom's mother in a flashback ([Latverian witches](../entities/latverian-witches.md), [Doctor Doom](../entities/doctor-doom.md), [Doom in the comics](../concepts/doom-comics-history.md)).
+- It is likely, but unestablished, that she shot during 2026 additional photography ([Production timeline](../analyses/production-timeline.md)).
 
 ## Reliability
-The casting rests on a trade report (THR). The role is RUMOR/speculation. Wikipedia lists her as a cameo ([[2026-11-23_wikipedia-avengers-doomsday-main-article]]).
+The casting rests on a trade report (THR). The role is RUMOR/speculation. Wikipedia lists her as a cameo ([wikipedia avengers doomsday main article, 2026-11-23](2026-11-23_wikipedia-avengers-doomsday-main-article.md)).
 
 ## Related
-- [[cameo-watch]] · [[theory-ranking]]
+- [Cameo watch](../analyses/cameo-watch.md) · [Theory ranking](../analyses/theory-ranking.md)

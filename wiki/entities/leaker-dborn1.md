@@ -15,15 +15,15 @@ Reddit user who posted the "full plot description" as a comment on r/LeaksAndRum
 ## Doomsday claims
 | Date | Claim | Status | Source page |
 |---|---|---|---|
-| 2026-02-27 | Steve and Peggy's son; Loki relocates them to the FF universe | VALIDATED | [[2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors]] |
-| 2026-02-27 | Doom's family died because of the Incursion Steve's presence caused | SUPPORTED (motive official; link to Steve OPEN) | [[2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors]] |
-| 2026-02-27 | X-Men hostile; the heroes clash | VALIDATED | [[2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors]] |
-| 2026-02-27 | Wolverine and Tobey die in the cold open | OPEN | [[2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors]] |
-| 2026-02-27 | Loki killed, heart ripped out; Doom kills Steve's son | OPEN | [[2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors]] |
-| 2026-02-27 | Doom creates Battleworld with memory-wiped heroes | OPEN | [[2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors]] |
+| 2026-02-27 | Steve and Peggy's son; Loki relocates them to the FF universe | VALIDATED | [dborn1 reddit full plot and jeremy rumors, 2026-02-27](../sources/2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors.md) |
+| 2026-02-27 | Doom's family died because of the Incursion Steve's presence caused | SUPPORTED (motive official; link to Steve OPEN) | [dborn1 reddit full plot and jeremy rumors, 2026-02-27](../sources/2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors.md) |
+| 2026-02-27 | X-Men hostile; the heroes clash | VALIDATED | [dborn1 reddit full plot and jeremy rumors, 2026-02-27](../sources/2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors.md) |
+| 2026-02-27 | Wolverine and Tobey die in the cold open | OPEN | [dborn1 reddit full plot and jeremy rumors, 2026-02-27](../sources/2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors.md) |
+| 2026-02-27 | Loki killed, heart ripped out; Doom kills Steve's son | OPEN | [dborn1 reddit full plot and jeremy rumors, 2026-02-27](../sources/2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors.md) |
+| 2026-02-27 | Doom creates Battleworld with memory-wiped heroes | OPEN | [dborn1 reddit full plot and jeremy rumors, 2026-02-27](../sources/2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors.md) |
 
 ## Assessment
 An anonymous single post, but endorsed by ComicBookMovie's sources, Campea and Burnett, and every checkable early beat has been validated. It is the root text that most later "full plots" copy, so those copies add no independent weight.
 
 ## Related
-- [[leaker-reliability]] · [[leak-digest]] · [[story-prediction]] · [[battleworld]] · [[steve-rogers]]
+- [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Story prediction](../analyses/story-prediction.md) · [Battleworld](../concepts/battleworld.md) · [Steve Rogers](steve-rogers.md)

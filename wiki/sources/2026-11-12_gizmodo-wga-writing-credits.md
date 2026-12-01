@@ -14,14 +14,14 @@ updated: 2026-11-23
 The Writers Guild directory lists Doomsday's final writing credits, including two actors.
 
 ## Key takeaways
-- Screenplay: Stephen McFeely & Michael Waldron ([[screenwriters]]).
-- Additional Literary Material: Eric Pearson, Chris McKenna, Erik Sommers, Jeff Loveness, Andrew Lanham, Destin Daniel Cretton, Ryan Reynolds, Hugh Jackman ([[screenwriters]]).
-- The Loveness and Cretton credits reflect the abandoned *Kang Dynasty* material ([[kang-to-doom-pivot]]).
-- The Reynolds and Jackman credits are read as dialogue for their own Deadpool and Wolverine appearances ([[deadpool-wolverine-cameos]], [[cameo-watch]]).
-- In August 2025, THR and TheWrap said Deadpool was in and Deadline said not. Promo appearances followed at SDCC and D23 2026 ([[deadpool-and-wolverine]]).
+- Screenplay: Stephen McFeely & Michael Waldron ([Screenwriters](../entities/screenwriters.md)).
+- Additional Literary Material: Eric Pearson, Chris McKenna, Erik Sommers, Jeff Loveness, Andrew Lanham, Destin Daniel Cretton, Ryan Reynolds, Hugh Jackman ([Screenwriters](../entities/screenwriters.md)).
+- The Loveness and Cretton credits reflect the abandoned *Kang Dynasty* material ([Kang-to-Doom pivot](../concepts/kang-to-doom-pivot.md)).
+- The Reynolds and Jackman credits are read as dialogue for their own Deadpool and Wolverine appearances ([Deadpool/Wolverine cameos](../entities/deadpool-wolverine-cameos.md), [Cameo watch](../analyses/cameo-watch.md)).
+- In August 2025, THR and TheWrap said Deadpool was in and Deadline said not. Promo appearances followed at SDCC and D23 2026 ([Deadpool & Wolverine](../entities/deadpool-and-wolverine.md)).
 
 ## Reliability
-A guild record reported by multiple outlets. The cameo inference is strong but not officially confirmed ([[2026-07-25_disney-sdcc-2026-hall-h-recap]], [[2026-11-23_wikipedia-production-of-doomsday-and-secret-wars]]).
+A guild record reported by multiple outlets. The cameo inference is strong but not officially confirmed ([disney sdcc 2026 hall h recap, 2026-07-25](2026-07-25_disney-sdcc-2026-hall-h-recap.md), [wikipedia production of doomsday and secret wars, 2026-11-23](2026-11-23_wikipedia-production-of-doomsday-and-secret-wars.md)).
 
 ## Related
-- [[screenwriters]] · [[cameo-watch]] · [[jonathan-hickman]]
+- [Screenwriters](../entities/screenwriters.md) · [Cameo watch](../analyses/cameo-watch.md) · [Jonathan Hickman](../entities/jonathan-hickman.md)

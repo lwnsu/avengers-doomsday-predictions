@@ -14,14 +14,14 @@ updated: 2026-11-23
 Leaked photos of the 1960s-era house under construction at Windsor Great Park. Later evidence shows it is Steve Rogers and Peggy Carter's home.
 
 ## Key takeaways
-- The photos show a 1960s house and a metal windmill prop reading "Chicago". No actors are visible ([[set-photo-catalog]]).
-- Scoopers claim a ship lands at the property and that it belongs to Captain Marvel. This is unconfirmed ([[leak-digest]]).
-- Fan theories ranged from Monica Rambeau's home to a Beast connection. The outlet itself expected them to be wrong ([[x-men-10005]]).
-- Evans's "Luke Cage" codename and the December 2025 teaser of Rogers at a house with a baby point to the Rogers–Carter home ([[steve-rogers]], [[stolen-lives]]).
-- The Russos chose locations to stop photos: "We don't want people getting photographs" ([[russo-brothers]]).
+- The photos show a 1960s house and a metal windmill prop reading "Chicago". No actors are visible ([Set photo catalog](../analyses/set-photo-catalog.md)).
+- Scoopers claim a ship lands at the property and that it belongs to Captain Marvel. This is unconfirmed ([Leak digest](../analyses/leak-digest.md)).
+- Fan theories ranged from Monica Rambeau's home to a Beast connection. The outlet itself expected them to be wrong ([X-Men (Earth-10005)](../entities/x-men-10005.md)).
+- Evans's "Luke Cage" codename and the December 2025 teaser of Rogers at a house with a baby point to the Rogers–Carter home ([Steve Rogers](../entities/steve-rogers.md), [Stolen lives](../concepts/stolen-lives.md)).
+- The Russos chose locations to stop photos: "We don't want people getting photographs" ([Russo brothers](../entities/russo-brothers.md)).
 
 ## Reliability
-The photos are evidence (CONFIRMED). The Captain Marvel ship claim is RUMOR. The Rogers-home reading is now strongly supported by on-record statements ([[2025-06-06_bracknell-news-windsor-great-park-planning]], [[2026-09-16_cinemablend-evans-atwell-codenames]]).
+The photos are evidence (CONFIRMED). The Captain Marvel ship claim is RUMOR. The Rogers-home reading is now strongly supported by on-record statements ([bracknell news windsor great park planning, 2025-06-06](2025-06-06_bracknell-news-windsor-great-park-planning.md), [cinemablend evans atwell codenames, 2026-09-16](2026-09-16_cinemablend-evans-atwell-codenames.md)).
 
 ## Related
-- [[set-photo-catalog]] · [[steve-rogers]] · [[theory-ranking]]
+- [Set photo catalog](../analyses/set-photo-catalog.md) · [Steve Rogers](../entities/steve-rogers.md) · [Theory ranking](../analyses/theory-ranking.md)

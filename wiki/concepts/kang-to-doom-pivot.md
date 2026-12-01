@@ -7,7 +7,7 @@ sources: 4
 ---
 # From Kang to Doom
 
-How *Avengers: The Kang Dynasty* became *Avengers: Doomsday* ([[2026-11-23_wikipedia-production-of-doomsday-and-secret-wars]], [[2024-07-27_sdcc-2024-rdj-doom-reveal]], [[2026-11-17_feige-doom-planned-before-kang-collapse]]):
+How *Avengers: The Kang Dynasty* became *Avengers: Doomsday* ([wikipedia production of doomsday and secret wars, 2026-11-23](../sources/2026-11-23_wikipedia-production-of-doomsday-and-secret-wars.md), [sdcc 2024 rdj doom reveal, 2024-07-27](../sources/2024-07-27_sdcc-2024-rdj-doom-reveal.md), [feige doom planned before kang collapse, 2026-11-17](../sources/2026-11-17_feige-doom-planned-before-kang-collapse.md)):
 
 | When | Event |
 |---|---|
@@ -18,12 +18,12 @@ How *Avengers: The Kang Dynasty* became *Avengers: Doomsday* ([[2026-11-23_wikip
 | Jul 2024 | McFeely pitches "the next scene after *Endgame*". The Russos come back and Downey signs. At SDCC Hall H, Downey unmasks as Doom: "New mask, same task." |
 
 ## Feige's revision (Nov 2026)
-Feige now says *Kang Dynasty* "would have been a set-up for Doom, midway through that movie." Kang was always meant to be a decoy for Doom ([[2026-11-18_slashfilm-feige-kang-dynasty-doom-midway]]).
+Feige now says *Kang Dynasty* "would have been a set-up for Doom, midway through that movie." Kang was always meant to be a decoy for Doom ([slashfilm feige kang dynasty doom midway, 2026-11-18](../sources/2026-11-18_slashfilm-feige-kang-dynasty-doom-midway.md)).
 
 ## What survived
-- The TVA, [[incursions]], the multiversal-war setup, and Loki's throne ([[loki-season-2]]).
-- Loveness and Cretton are still credited for "additional literary material" ([[2026-11-12_gizmodo-wga-writing-credits]]).
-- Kang himself has not been announced. Theories that a Kang variant appears rate **LOW** ([[theory-ranking]]).
+- The TVA, [Incursions](incursions.md), the multiversal-war setup, and Loki's throne ([Loki season 2](../entities/loki-season-2.md)).
+- Loveness and Cretton are still credited for "additional literary material" ([gizmodo wga writing credits, 2026-11-12](../sources/2026-11-12_gizmodo-wga-writing-credits.md)).
+- Kang himself has not been announced. Theories that a Kang variant appears rate **LOW** ([Theory ranking](../analyses/theory-ranking.md)).
 
 ## Related
-- [[doctor-doom]] · [[kevin-feige]] · [[screenwriters]]
+- [Doctor Doom](../entities/doctor-doom.md) · [Kevin Feige](../entities/kevin-feige.md) · [Screenwriters](../entities/screenwriters.md)

@@ -14,15 +14,15 @@ updated: 2026-11-23
 The only leak of the shoot to show principal cast in costume. Three heroes from different teams appear on a retro spaceship interior.
 
 ## Key takeaways
-- Danny Ramirez appears as Joaquin Torres in his [[captain-america-brave-new-world]] suit ([[sam-wilson]]).
-- Wyatt Russell appears as John Walker in his [[thunderbolts]] post-credits costume, leaning on a console ([[new-avengers]]).
-- Ebon Moss-Bachrach is in a full motion-capture suit as the Thing, so the CGI approach continues ([[fantastic-four]]).
-- The set has retro consoles against bluescreen and is read as a Fantastic Four craft ([[multiverse-earths]]).
-- Letitia Wright was reportedly on set the same day ([[wakanda-and-talokan]]).
+- Danny Ramirez appears as Joaquin Torres in his [Captain America: Brave New World](../entities/captain-america-brave-new-world.md) suit ([Sam Wilson](../entities/sam-wilson.md)).
+- Wyatt Russell appears as John Walker in his [Thunderbolts\*](../entities/thunderbolts.md) post-credits costume, leaning on a console ([New Avengers](../entities/new-avengers.md)).
+- Ebon Moss-Bachrach is in a full motion-capture suit as the Thing, so the CGI approach continues ([Fantastic Four](../entities/fantastic-four.md)).
+- The set has retro consoles against bluescreen and is read as a Fantastic Four craft ([Multiverse Earths](../concepts/multiverse-earths.md)).
+- Letitia Wright was reportedly on set the same day ([Wakanda and Talokan](../entities/wakanda-and-talokan.md)).
 - IGN speculates this group holds the line while bigger stars fight elsewhere.
 
 ## Reliability
-This is photo evidence reported by IGN, ComicBook.com and others. The plot readings are speculation ([[2025-09-19_worldofreel-doomsday-wraps]]).
+This is photo evidence reported by IGN, ComicBook.com and others. The plot readings are speculation ([worldofreel doomsday wraps, 2025-09-19](2025-09-19_worldofreel-doomsday-wraps.md)).
 
 ## Related
-- [[set-photo-catalog]] · [[leak-digest]] · [[fantastic-four-first-steps]]
+- [Set photo catalog](../analyses/set-photo-catalog.md) · [Leak digest](../analyses/leak-digest.md) · [The Fantastic Four: First Steps](../entities/fantastic-four-first-steps.md)

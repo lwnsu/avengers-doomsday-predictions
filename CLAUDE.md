@@ -3,8 +3,8 @@
 An LLM-maintained knowledge base in the style of Karpathy's
 [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f):
 raw sources go in, an interlinked markdown wiki is compiled from them, and
-dated, scored predictions come out. Browse it in Obsidian (wikilinks, graph
-view, Dataview over frontmatter).
+dated, scored predictions come out. Readable on GitHub and in Obsidian
+(graph view, Dataview over frontmatter).
 
 ## Layers
 
@@ -32,9 +32,17 @@ wiki/
   analyses/       catalogs, comparisons, claim ledgers, predictions
 ```
 
-Slugs are kebab-case and unique across the whole wiki, so `[[slug]]` resolves
-without a folder. Source page slug = raw filename stem
-(e.g. `[[2026-11-23_final-trailer-gma]]`).
+Slugs (filenames) are kebab-case and unique across the whole wiki. Source page
+slug = raw filename stem (e.g. `sources/2026-11-23_final-trailer.md`).
+
+**Links are relative markdown links, never `[[wikilinks]]`**, so they render on
+GitHub as well as in Obsidian. The path is relative to the linking file:
+
+- from `analyses/story-prediction.md` → `[Doctor Doom](../entities/doctor-doom.md)`
+- from `index.md` → `[Doctor Doom](entities/doctor-doom.md)`
+- link text: the page's short name ("Doctor Doom", "Stolen lives"); for a source
+  citation, the slug words plus date: `[final trailer, 2026-11-23](../sources/2026-11-23_final-trailer.md)`
+- escape `*` in link text (`Thunderbolts\*`).
 
 ## Page format
 
@@ -53,11 +61,11 @@ One-paragraph summary.
 ## Sections…
 
 ## Related
-- [[other-page]]
+- [Other page](../analyses/other-page.md)
 ```
 
 - **Citations**: every non-obvious claim ends with one or more source links,
-  e.g. `… appears with the Fantastic Four ([[2026-11-23_final-trailer-gma]]).`
+  e.g. `… appears with the Fantastic Four ([final trailer, 2026-11-23](../sources/2026-11-23_final-trailer.md)).`
 - **Evidence grade**, used on claims in entity/analysis pages:
   - `OFFICIAL` — shown/said in Marvel/Disney material or on record by the filmmakers
   - `CONFIRMED` — trade report (Deadline/THR/Variety) or photo/video evidence
@@ -88,9 +96,11 @@ entity/concept/analysis page (typically 5–15), update `index.md`, append to
 **Query**: read `index.md` first, then the relevant pages; answer with
 citations. File durable answers back as `analyses/` pages.
 
-**Lint**: look for contradictions, stale claims (superseded by newer
-sources), orphan pages, unresolved wikilinks, claims without citations, and
-entities mentioned often without a page. Log findings and fixes.
+**Lint**: run `python3 tools/lint.py` (broken links, stray `[[wikilinks]]`,
+orphans, frontmatter, raw files without a source page), then look for
+contradictions, stale claims (superseded by newer sources), claims without
+citations, and entities mentioned often without a page. Log findings and fixes.
+`python3 tools/build_index.py` regenerates the auto sections of `index.md`.
 
 ## Log format
 

@@ -14,13 +14,13 @@ updated: 2026-11-23
 Variety, relaying Feige's Empire interview via The Playlist. Doom was already planned as the twist villain inside *The Kang Dynasty* before Jonathan Majors was fired.
 
 ## Key takeaways
-- [[kevin-feige]]: the film "probably would still have been called 'The Kang Dynasty'" but would have set up Doom "midway through" ([[kang-to-doom-pivot]]).
-- Marvel approached [[robert-downey-jr]]'s agent around the *Quantumania* premiere in February 2023, weeks before Majors' arrest.
+- [Kevin Feige](../entities/kevin-feige.md): the film "probably would still have been called 'The Kang Dynasty'" but would have set up Doom "midway through" ([Kang-to-Doom pivot](../concepts/kang-to-doom-pivot.md)).
+- Marvel approached [Robert Downey Jr.](../entities/robert-downey-jr.md)'s agent around the *Quantumania* premiere in February 2023, weeks before Majors' arrest.
 - Feige: the Majors case "accelerated" things, but "the Doom of it all was well underway," and *The Kang Dynasty* was already changing after *Quantumania* underperformed.
-- The raw file's note on what carries over from the Kang era (TVA, incursions, Loki holding the timelines, Cassie Lang) is the capturing agent's inference ([[tva]], [[loki-season-2]], [[scott-and-cassie-lang]]).
+- The raw file's note on what carries over from the Kang era (TVA, incursions, Loki holding the timelines, Cassie Lang) is the capturing agent's inference ([TVA](../entities/tva.md), [Loki season 2](../entities/loki-season-2.md), [Scott and Cassie Lang](../entities/scott-and-cassie-lang.md)).
 
 ## Reliability
-Feige is on record, relayed by a trade outlet. It matches Wikipedia's account of the pivot ([[unknown_wikipedia-production-doomsday-secret-wars]]).
+Feige is on record, relayed by a trade outlet. It matches Wikipedia's account of the pivot ([wikipedia production doomsday secret wars](unknown_wikipedia-production-doomsday-secret-wars.md)).
 
 ## Related
-- [[doctor-doom]] · [[production-timeline]] · [[2023-11-09_loki-s2-finale-glorious-purpose]] · [[avengers-doomsday]]
+- [Doctor Doom](../entities/doctor-doom.md) · [Production timeline](../analyses/production-timeline.md) · [loki s2 finale glorious purpose, 2023-11-09](2023-11-09_loki-s2-finale-glorious-purpose.md) · [Avengers: Doomsday](../topics/avengers-doomsday.md)

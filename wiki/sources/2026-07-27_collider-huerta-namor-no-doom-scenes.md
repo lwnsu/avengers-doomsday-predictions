@@ -14,15 +14,15 @@ updated: 2026-11-23
 An SDCC 2026 exclusive with Tenoch Huerta, bundled with other cast filming anecdotes.
 
 ## Key takeaways
-- Huerta says Namor and Doom "don't have direct interaction in this part of the story" ([[wakanda-and-talokan]], [[doctor-doom]]).
-- He says the [[avengers-secret-wars]] script isn't done. The Russos said filming would start "soon".
-- With "twentysomething characters", each role is smaller. His agents were told only hours before the livestream ([[cast-ledger]]).
-- Simu Liu was starstruck by McKellen and Stewart ([[shang-chi]], [[x-men-10005]]).
-- Mackie called the set "like summer camp" and said Bettany was "next door shooting his show" ([[sam-wilson]], [[visionquest]]).
-- Pullman: "every character has their moment"; the film is not a cameo fest ([[new-avengers]]).
+- Huerta says Namor and Doom "don't have direct interaction in this part of the story" ([Wakanda and Talokan](../entities/wakanda-and-talokan.md), [Doctor Doom](../entities/doctor-doom.md)).
+- He says the [Avengers: Secret Wars](../entities/avengers-secret-wars.md) script isn't done. The Russos said filming would start "soon".
+- With "twentysomething characters", each role is smaller. His agents were told only hours before the livestream ([Cast ledger](../analyses/cast-ledger.md)).
+- Simu Liu was starstruck by McKellen and Stewart ([Shang-Chi](../entities/shang-chi.md), [X-Men (Earth-10005)](../entities/x-men-10005.md)).
+- Mackie called the set "like summer camp" and said Bettany was "next door shooting his show" ([Sam Wilson](../entities/sam-wilson.md), [VisionQuest](../entities/visionquest.md)).
+- Pullman: "every character has their moment"; the film is not a cameo fest ([New Avengers](../entities/new-avengers.md)).
 
 ## Reliability
-Cast are on record with established outlets. Mackie's Bettany clarification is consistent with Bettany's Secret Wars casting ([[2025-01-22_casting-denials-cumberbatch-johansson-olsen-holland]]).
+Cast are on record with established outlets. Mackie's Bettany clarification is consistent with Bettany's Secret Wars casting ([casting denials cumberbatch johansson olsen holland, 2025-01-22](2025-01-22_casting-denials-cumberbatch-johansson-olsen-holland.md)).
 
 ## Related
-- [[character-fates]] · [[2025-05-27_comicbook-bahrain-mbaku-shuri-set-photo]]
+- [Character fates](../analyses/character-fates.md) · [comicbook bahrain mbaku shuri set photo, 2025-05-27](2025-05-27_comicbook-bahrain-mbaku-shuri-set-photo.md)

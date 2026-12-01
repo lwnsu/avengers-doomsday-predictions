@@ -15,10 +15,10 @@ An X account created in September 2026 whose bio says "Unofficial | Parody | Sat
 ## Doomsday claims
 | Date | Claim | Status | Source page |
 |---|---|---|---|
-| 2026-10-12 | Disney "panicking" after test screenings; film a "harrowing bloodbath" | CONTRADICTED | [[2026-04-12_test-screenings-roundup]] |
+| 2026-10-12 | Disney "panicking" after test screenings; film a "harrowing bloodbath" | CONTRADICTED | [test screenings roundup, 2026-04-12](../sources/2026-04-12_test-screenings-roundup.md) |
 
 ## Assessment
 Fabricated content (1.3M views; Community Notes added). Exclude from any evidence weighting.
 
 ## Related
-- [[leaker-reliability]] · [[leak-digest]] · [[production-timeline]]
+- [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Production timeline](../analyses/production-timeline.md)

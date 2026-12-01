@@ -14,13 +14,13 @@ updated: 2026-11-23
 Camera and Steadicam operator Hannah Jell posted behind-the-scenes images after wrap, showing two practical locations with no cast visible.
 
 ## Key takeaways
-- The images show a forest location and a desert location ([[set-photo-catalog]]).
-- Fans speculate the forest is Latveria and the desert is the Void or the Bahrain material ([[doctor-doom]], [[wakanda-and-talokan]]).
-- The December 2025 teaser later showed Thor praying in a forest ([[thor]], [[marketing-timeline]]).
+- The images show a forest location and a desert location ([Set photo catalog](../analyses/set-photo-catalog.md)).
+- Fans speculate the forest is Latveria and the desert is the Void or the Bahrain material ([Doctor Doom](../entities/doctor-doom.md), [Wakanda and Talokan](../entities/wakanda-and-talokan.md)).
+- The December 2025 teaser later showed Thor praying in a forest ([Thor](../entities/thor.md), [Marketing timeline](../analyses/marketing-timeline.md)).
 - ComicBookMovie notes that almost no imagery of principal cast in costume leaked.
 
 ## Reliability
-The photos come from crew. Readings of the locations are speculation ([[2025-05-27_comicbook-bahrain-mbaku-shuri-set-photo]]).
+The photos come from crew. Readings of the locations are speculation ([comicbook bahrain mbaku shuri set photo, 2025-05-27](2025-05-27_comicbook-bahrain-mbaku-shuri-set-photo.md)).
 
 ## Related
-- [[set-photo-catalog]] · [[production-timeline]]
+- [Set photo catalog](../analyses/set-photo-catalog.md) · [Production timeline](../analyses/production-timeline.md)

@@ -15,12 +15,12 @@ Images claiming to show the first Doomsday Funko wave. Funko trackers and Funko 
 
 ## Key takeaways
 - Claim: a Funko lineup with Doom, the FF, Sam's Cap, Thor, "God Loki", Bucky, Yelena, M'Baku, Magneto and Mystique. Status: **CONTRADICTED**. The images are fake (DisTrackers; Funko).
-- Claim: Binary (Maria Rambeau) returns. Status: **OPEN**/unsupported. [[leaker-mttsh]] amplified it as a confirmation before the debunk ([[cameo-watch]]).
-- Claim: a bearded Steve with Mjolnir. The figure was fake, but the beat is **VALIDATED** by the trailers ([[steve-rogers]], [[2026-07-20_official-trailer-1]]). The fake reused existing rumors.
-- Real Funko listings (Apr 2026) showed only announced characters ([[2026-07-26_hasbro-marvel-legends-and-lord-doom-cut-design]]).
+- Claim: Binary (Maria Rambeau) returns. Status: **OPEN**/unsupported. [MTTSH](../entities/leaker-mttsh.md) amplified it as a confirmation before the debunk ([Cameo watch](../analyses/cameo-watch.md)).
+- Claim: a bearded Steve with Mjolnir. The figure was fake, but the beat is **VALIDATED** by the trailers ([Steve Rogers](../entities/steve-rogers.md), [official trailer 1, 2026-07-20](2026-07-20_official-trailer-1.md)). The fake reused existing rumors.
+- Real Funko listings (Apr 2026) showed only announced characters ([hasbro marvel legends and lord doom cut design, 2026-07-26](2026-07-26_hasbro-marvel-legends-and-lord-doom-cut-design.md)).
 
 ## Reliability
-DEBUNKED by Funko itself. Its main value is as evidence that MTTSH doesn't vet merch leaks ([[leaker-reliability]]).
+DEBUNKED by Funko itself. Its main value is as evidence that MTTSH doesn't vet merch leaks ([Leaker reliability](../analyses/leaker-reliability.md)).
 
 ## Related
-- [[leaker-mttsh]] · [[leak-digest]] · [[marketing-timeline]]
+- [MTTSH](../entities/leaker-mttsh.md) · [Leak digest](../analyses/leak-digest.md) · [Marketing timeline](../analyses/marketing-timeline.md)

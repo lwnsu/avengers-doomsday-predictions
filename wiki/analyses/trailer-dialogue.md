@@ -9,14 +9,14 @@ sources: 9
 
 Every plot-relevant line from official material, grouped by who says it. The source is in brackets. Quotes are short excerpts.
 
-## Doom ([[doctor-doom]])
-- "All of you have lived stolen lives… Now you must give them back." [D23; final trailer] → [[stolen-lives]]
+## Doom ([Doctor Doom](../entities/doctor-doom.md))
+- "All of you have lived stolen lives… Now you must give them back." [D23; final trailer] → [Stolen lives](../concepts/stolen-lives.md)
 - "Hell answers to me. For I am Doom." [D23]
 - "Let's get started." (as he raises the Sentinels) [final trailer]
-- "Scarlet Witch, awaken. Your power will be mine." [VisionQuest tag → [[visionquest]]]
+- "Scarlet Witch, awaken. Your power will be mine." [VisionQuest tag → [VisionQuest](../entities/visionquest.md)]
 - "Something's coming… we shall be faced with an unthinkable decision." [July trailer; Deadline credits this to Xavier instead. **Conflict**]
 
-## Sue Storm, about Victor ([[fantastic-four]])
+## Sue Storm, about Victor ([Fantastic Four](../entities/fantastic-four.md))
 - "Victor was always the smartest guy in every room… He used to be kind… caring… And then, everything he loved was taken from him… I did not realize that he was broken." [D23]
 
 ## Reed
@@ -24,7 +24,7 @@ Every plot-relevant line from official material, grouped by who says it. The sou
 - "Are you Steve Rogers?" [final trailer]
 - Sue to Reed: "How long do we have?" [July social clip]
 
-## Steve Rogers ([[steve-rogers]])
+## Steve Rogers ([Steve Rogers](../entities/steve-rogers.md))
 - "We made a choice that we knew was right. Why does it feel so wrong to lie to him?" [final]
 - "Years ago, we did what was needed to make the world right… But we didn't know those choices would have consequences." [final]
 - "There were six of us. We were called the Avengers." [final]
@@ -38,7 +38,7 @@ Every plot-relevant line from official material, grouped by who says it. The sou
 ## Steve's son
 - "Holy crap. Dad, were you a superhero?" [final]
 
-## Thor ([[thor]])
+## Thor ([Thor](../entities/thor.md))
 - "Lend me the strength of the all-fathers… defeat one more enemy… and return home to her" [teaser 2]
 - "I've fought with many warriors… far stronger than all of us… they died… threats that scared me far less than this one." [July]
 - "Put aside your petty squabbles… you will return as brothers and sisters." [July]
@@ -47,11 +47,11 @@ Every plot-relevant line from official material, grouped by who says it. The sou
 - "we're going to need a miracle." [July]
 - "It's not possible." (when Steve calls Mjolnir) [July]
 
-## X-Men ([[x-men-10005]])
+## X-Men ([X-Men (Earth-10005)](../entities/x-men-10005.md))
 - Magneto: "Death comes for us all… Who will you be when you close your eyes?" [teaser 3]
 - Cyclops: **"To me, my X-Men!"** [final]
 
-## Wakanda ([[wakanda-and-talokan]])
+## Wakanda ([Wakanda and Talokan](../entities/wakanda-and-talokan.md))
 - Shuri: "I've lost everyone that matters to me. A king has his duties… I have mine." [teaser 4]
 - M'Baku: "King M'Baku of Wakanda." Ben: "Ben. Yancy Street between Broome and Grand." [teaser 4]
 
@@ -61,8 +61,8 @@ Every plot-relevant line from official material, grouped by who says it. The sou
 
 ## Reading the lines (INFERENCE)
 - **Thor** is the morale leader who rallies the teams, and **Steve** is the strategic and moral centre. **Sam** is the formal leader but is being sidelined, which is a likely source of friction.
-- Magneto's "who will you be when you close your eyes" and Thor's "they died" both prepare the audience for deaths ([[character-fates]]).
-- "Unthinkable decision" points to the [[time-runs-out]] dilemma: destroy another Earth, or let both die.
+- Magneto's "who will you be when you close your eyes" and Thor's "they died" both prepare the audience for deaths ([Character fates](character-fates.md)).
+- "Unthinkable decision" points to the [Time Runs Out](../concepts/time-runs-out.md) dilemma: destroy another Earth, or let both die.
 
 ## Related
-- [[marketing-timeline]] · [[2026-11-23_final-trailer]] · [[2026-08-15_d23-special-look]] · [[2026-07-20_official-trailer-1]]
+- [Marketing timeline](marketing-timeline.md) · [final trailer, 2026-11-23](../sources/2026-11-23_final-trailer.md) · [d23 special look, 2026-08-15](../sources/2026-08-15_d23-special-look.md) · [official trailer 1, 2026-07-20](../sources/2026-07-20_official-trailer-1.md)

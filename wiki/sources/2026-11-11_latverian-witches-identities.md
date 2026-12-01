@@ -14,15 +14,15 @@ updated: 2026-11-23
 Den of Geek's theory piece on the three masked witches (scarlet, purple, green) in Doomsday marketing, written right after the VisionQuest Doom/Wanda scene.
 
 ## Key takeaways
-- Marketing shows three masked witches in color-coded robes, plus a masked male figure in brown and green ([[latverian-witches]], [[marketing-timeline]]).
-- The scarlet witch is effectively identified as Wanda by the [[visionquest]] scene ([[scarlet-witch]]).
-- Speculation: purple is Clea, whose capture could force [[doctor-strange]] to collaborate, as Strange does as Doom's sheriff in [[secret-wars-2015]].
-- Speculation on green: Sylvie, Cynthia von Doom, Doom's lost love Valeria, or an aged-up Valeria Richards ([[doom-comics-history]], [[loki]]).
-- The outlet suggests Doom targets heroes' children, including Steve's son and Thor's Love ([[stolen-lives]]).
+- Marketing shows three masked witches in color-coded robes, plus a masked male figure in brown and green ([Latverian witches](../entities/latverian-witches.md), [Marketing timeline](../analyses/marketing-timeline.md)).
+- The scarlet witch is effectively identified as Wanda by the [VisionQuest](../entities/visionquest.md) scene ([Scarlet Witch](../entities/scarlet-witch.md)).
+- Speculation: purple is Clea, whose capture could force [Doctor Strange](../entities/doctor-strange.md) to collaborate, as Strange does as Doom's sheriff in [Secret Wars (2015)](../concepts/secret-wars-2015.md).
+- Speculation on green: Sylvie, Cynthia von Doom, Doom's lost love Valeria, or an aged-up Valeria Richards ([Doom in the comics](../concepts/doom-comics-history.md), [Loki](../entities/loki.md)).
+- The outlet suggests Doom targets heroes' children, including Steve's son and Thor's Love ([Stolen lives](../concepts/stolen-lives.md)).
 - Open question: are the witches the film's substitute for the Beyonders and Molecule Man?
 
 ## Reliability
-That the witches exist and that one is Wanda are OFFICIAL (marketing and the VisionQuest scene). Every other identity is speculation (RUMOR). GamesRadar calls the witches movie-original ([[2026-11-11_visionquest-finale-doom-wanda]]).
+That the witches exist and that one is Wanda are OFFICIAL (marketing and the VisionQuest scene). Every other identity is speculation (RUMOR). GamesRadar calls the witches movie-original ([visionquest finale doom wanda, 2026-11-11](2026-11-11_visionquest-finale-doom-wanda.md)).
 
 ## Related
-- [[2022-05-07_mom-clea-incursion-tease]] · [[theory-ranking]] · [[doctor-doom]] · [[avengers-doomsday]]
+- [mom clea incursion tease, 2022-05-07](2022-05-07_mom-clea-incursion-tease.md) · [Theory ranking](../analyses/theory-ranking.md) · [Doctor Doom](../entities/doctor-doom.md) · [Avengers: Doomsday](../topics/avengers-doomsday.md)

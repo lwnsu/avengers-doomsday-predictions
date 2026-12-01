@@ -14,16 +14,16 @@ updated: 2026-11-23
 ComicBook.com ties the VisionQuest stinger to the SDCC witch costumes and to leaked promo images.
 
 ## Key takeaways
-- VisionQuest Ep. 8 stinger: Doom resurrects Wanda to harness her power for his multiversal mission ([[visionquest]], [[scarlet-witch]], [[doctor-doom]]).
-- SDCC 2026 costume display: three "Latverian Witches" plus a masked right hand named "Boris" ([[latverian-witches]]).
+- VisionQuest Ep. 8 stinger: Doom resurrects Wanda to harness her power for his multiversal mission ([VisionQuest](../entities/visionquest.md), [Scarlet Witch](../entities/scarlet-witch.md), [Doctor Doom](../entities/doctor-doom.md)).
+- SDCC 2026 costume display: three "Latverian Witches" plus a masked right hand named "Boris" ([Latverian witches](../entities/latverian-witches.md)).
 - Red witch = Wanda. **HIGH**.
-- Boris = Doctor Strange, because the mask has a third-eye hole that matches [[multiverse-of-madness]] ([[doctor-strange]]). **MEDIUM-HIGH**.
+- Boris = Doctor Strange, because the mask has a third-eye hole that matches [Multiverse of Madness](../entities/multiverse-of-madness.md) ([Doctor Strange](../entities/doctor-strange.md)). **MEDIUM-HIGH**.
 - Green witch = Sylvie: Sophia Di Martino "liked" a fan comment asking about a Latveria Witch role and was seen near the shoot. **MEDIUM**.
-- The witches later turn on Doom in [[avengers-secret-wars]]. **MEDIUM**.
+- The witches later turn on Doom in [Avengers: Secret Wars](../entities/avengers-secret-wars.md). **MEDIUM**.
 - Alternative: they stay masked until the end of Doomsday or a post-credits scene. **MEDIUM**.
 
 ## Reliability
-The stinger and costume display are OFFICIAL; the August promo images are leaks; the identities are inference. Den of Geek reaches the same core conclusion ([[2026-11-11_denofgeek-latverian-witches-identities]]).
+The stinger and costume display are OFFICIAL; the August promo images are leaks; the identities are inference. Den of Geek reaches the same core conclusion ([denofgeek latverian witches identities, 2026-11-11](2026-11-11_denofgeek-latverian-witches-identities.md)).
 
 ## Related
-- [[2026-07-25_sdcc-hall-h-panel]] · [[cameo-watch]] · [[loki]] · [[theory-ranking]]
+- [sdcc hall h panel, 2026-07-25](2026-07-25_sdcc-hall-h-panel.md) · [Cameo watch](../analyses/cameo-watch.md) · [Loki](../entities/loki.md) · [Theory ranking](../analyses/theory-ranking.md)

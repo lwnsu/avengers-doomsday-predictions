@@ -26,8 +26,10 @@ def frontmatter(text):
 
 
 def title(text, fallback):
+    """H1 of the page, escaped for use as markdown link text."""
     m = re.search(r"^# (.+)$", text, re.M)
-    return m.group(1).strip() if m else fallback
+    raw = m.group(1).strip() if m else fallback
+    return re.sub(r"(?<!\\)([*\[\]])", r"\\\1", raw)
 
 
 def sources_block():
@@ -38,7 +40,7 @@ def sources_block():
         raw = fm.get("raw", "")
         category = raw.split("/")[2] if raw.count("/") >= 3 else "other"
         groups[category].append(
-            f"- [[{p.stem}]] — {title(text, p.stem)} · `{fm.get('grade', '?')}` · {fm.get('kind', '?')}"
+            f"- [{title(text, p.stem)}](sources/{p.name}) · `{fm.get('grade', '?')}` · {fm.get('kind', '?')}"
         )
     order = ["official", "production", "context", "leaks", "theories", "other"]
     out = []
@@ -55,7 +57,7 @@ def leakers_block():
     for p in sorted((WIKI / "entities").glob("leaker-*.md")):
         text = p.read_text()
         fm = frontmatter(text)
-        rows.append(f"- [[{p.stem}]] — {title(text, p.stem)} · reliability `{fm.get('reliability', '?')}`")
+        rows.append(f"- [{title(text, p.stem)}](entities/{p.name}) · reliability `{fm.get('reliability', '?')}`")
     return "\n".join(rows)
 
 

@@ -11,19 +11,19 @@ updated: 2026-11-23
 ---
 # Nov 2025 image leaks (makeup tests) and variablelace's claims
 
-Covers the November 2025 wave of alleged production images (makeup tests of Tobey Maguire and Gambit) and the claims [[leaker-variablelace]] made alongside it.
+Covers the November 2025 wave of alleged production images (makeup tests of Tobey Maguire and Gambit) and the claims [variablelace](../entities/leaker-variablelace.md) made alongside it.
 
 ## Key takeaways
-- Claim (@EmberOnMain2 images): makeup tests of Tobey Maguire as Spider-Man and Gambit, plus renders of "Nomad" Steve and Sentry. Status: **OPEN** for Tobey ([[spider-man]], [[cameo-watch]]). Disney takedowns were read as authentication.
+- Claim (@EmberOnMain2 images): makeup tests of Tobey Maguire as Spider-Man and Gambit, plus renders of "Nomad" Steve and Sentry. Status: **OPEN** for Tobey ([Spider-Man](../entities/spider-man.md), [Cameo watch](../analyses/cameo-watch.md)). Disney takedowns were read as authentication.
 - A second wave of polished renders (Nov 20) included Captain Marvel and Strange. Judged likely fake or AI by the outlet. Status: **OPEN**/doubtful.
-- Claim (variablelace, Nov 6 2025): "Chris Evans is 100% back and wields Mjolnir". Status: **VALIDATED** ([[2026-07-20_official-trailer-1]], [[steve-rogers]]).
-- Claim (variablelace, Nov 9 2025): Doom had a wife and son and is going after Steve. Status: **VALIDATED** in substance ([[2026-11-12_empire-doomsday-issue-exclusives]], [[stolen-lives]]).
-- Claim (variablelace, Dec 6 2025): Kate Bishop and Cassie are in the film. Status: **VALIDATED** ([[kate-bishop]], [[scott-and-cassie-lang]]). Kamala Khan: **OPEN**.
-- Claim (variablelace): "Hulk will not be smashing". Status: **CONTRADICTED**-leaning: [[endgame-encore]] shows Hulk taken by Doom, and THR says Ruffalo is in ([[bruce-banner]]).
-- Claim (variablelace, Nov 20 2025): Tobey is back with a short beard; Deadpool and Wolverine are in. Status: **OPEN**. Claim (Dec 8 2025): "mostly Doom vs. Steve". Status: **VALIDATED** in theme ([[2026-11-23_final-trailer]]).
+- Claim (variablelace, Nov 6 2025): "Chris Evans is 100% back and wields Mjolnir". Status: **VALIDATED** ([official trailer 1, 2026-07-20](2026-07-20_official-trailer-1.md), [Steve Rogers](../entities/steve-rogers.md)).
+- Claim (variablelace, Nov 9 2025): Doom had a wife and son and is going after Steve. Status: **VALIDATED** in substance ([empire doomsday issue exclusives, 2026-11-12](2026-11-12_empire-doomsday-issue-exclusives.md), [Stolen lives](../concepts/stolen-lives.md)).
+- Claim (variablelace, Dec 6 2025): Kate Bishop and Cassie are in the film. Status: **VALIDATED** ([Kate Bishop](../entities/kate-bishop.md), [Scott and Cassie Lang](../entities/scott-and-cassie-lang.md)). Kamala Khan: **OPEN**.
+- Claim (variablelace): "Hulk will not be smashing". Status: **CONTRADICTED**-leaning: [Endgame: Encore](../entities/endgame-encore.md) shows Hulk taken by Doom, and THR says Ruffalo is in ([Bruce Banner](../entities/bruce-banner.md)).
+- Claim (variablelace, Nov 20 2025): Tobey is back with a short beard; Deadpool and Wolverine are in. Status: **OPEN**. Claim (Dec 8 2025): "mostly Doom vs. Steve". Status: **VALIDATED** in theme ([final trailer, 2026-11-23](2026-11-23_final-trailer.md)).
 
 ## Reliability
-MIXED. Variablelace's verbal claims mostly hold. The image waves range from plausibly real (makeup tests) to likely AI (the polished renders). [[2026-08-18_tobey-vs-wolverine-set-photo-opening-scene]] adds later photo evidence for Tobey.
+MIXED. Variablelace's verbal claims mostly hold. The image waves range from plausibly real (makeup tests) to likely AI (the polished renders). [tobey vs wolverine set photo opening scene, 2026-08-18](2026-08-18_tobey-vs-wolverine-set-photo-opening-scene.md) adds later photo evidence for Tobey.
 
 ## Related
-- [[leaker-variablelace]] · [[set-photo-catalog]] · [[leak-digest]] · [[leaker-reliability]]
+- [variablelace](../entities/leaker-variablelace.md) · [Set photo catalog](../analyses/set-photo-catalog.md) · [Leak digest](../analyses/leak-digest.md) · [Leaker reliability](../analyses/leaker-reliability.md)

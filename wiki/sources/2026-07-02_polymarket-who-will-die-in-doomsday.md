@@ -15,24 +15,24 @@ A real-money prediction market that puts crowd prices on character deaths. It is
 
 ## Key takeaways
 - Prices captured 2026-11-23 (chance of dying):
-  - Loki 88% ([[loki]])
-  - Thor 76% ([[thor]])
-  - Sam Wilson 68% ([[sam-wilson]])
-  - Spider-Man, any version, 60.5% ([[spider-man]])
-  - Shang-Chi 50% ([[shang-chi]])
-  - Ant-Man 43.5% ([[scott-and-cassie-lang]])
-  - Steve Rogers 38.5% ([[steve-rogers]])
-  - Doctor Strange 34% ([[doctor-strange]])
-  - Doom 7% ([[doctor-doom]])
+  - Loki 88% ([Loki](../entities/loki.md))
+  - Thor 76% ([Thor](../entities/thor.md))
+  - Sam Wilson 68% ([Sam Wilson](../entities/sam-wilson.md))
+  - Spider-Man, any version, 60.5% ([Spider-Man](../entities/spider-man.md))
+  - Shang-Chi 50% ([Shang-Chi](../entities/shang-chi.md))
+  - Ant-Man 43.5% ([Scott and Cassie Lang](../entities/scott-and-cassie-lang.md))
+  - Steve Rogers 38.5% ([Steve Rogers](../entities/steve-rogers.md))
+  - Doctor Strange 34% ([Doctor Strange](../entities/doctor-strange.md))
+  - Doom 7% ([Doctor Doom](../entities/doctor-doom.md))
 - The rules inflate the YES prices:
   - Deaths that are later reversed still count.
   - Deaths in any timeline or dimension shown count, so a Tobey Spider-Man or Thor variant death resolves YES.
 - The market is thin: about $55.6k total, with most single-character markets under $11k.
-- Tom's Guide snapshot (Nov 10) had a similar order, with Doom at 9%. Its writer guesses Loki survives and Doom carries into [[avengers-secret-wars]].
-- Our read: Loki and Thor at the top fit the theories that Doom takes Loki's timeline power and that Thor makes an Odinforce sacrifice. **MEDIUM-HIGH** and **MEDIUM** respectively. Sam at 68% looks high, since he is framed as the team's leader ([[2026-11-12_empire-doom-worth-being-scared-of-theories]]).
+- Tom's Guide snapshot (Nov 10) had a similar order, with Doom at 9%. Its writer guesses Loki survives and Doom carries into [Avengers: Secret Wars](../entities/avengers-secret-wars.md).
+- Our read: Loki and Thor at the top fit the theories that Doom takes Loki's timeline power and that Thor makes an Odinforce sacrifice. **MEDIUM-HIGH** and **MEDIUM** respectively. Sam at 68% looks high, since he is framed as the team's leader ([empire doom worth being scared of theories, 2026-11-12](2026-11-12_empire-doom-worth-being-scared-of-theories.md)).
 
 ## Reliability
-Crowd speculation with thin liquidity, so RUMOR. Useful as a popularity gauge, not as evidence. Compare with analyst picks in [[2026-08-19_geekvibesnation-death-predictions]].
+Crowd speculation with thin liquidity, so RUMOR. Useful as a popularity gauge, not as evidence. Compare with analyst picks in [geekvibesnation death predictions, 2026-08-19](2026-08-19_geekvibesnation-death-predictions.md).
 
 ## Related
-- [[character-fates]] · [[theory-ranking]] · [[story-prediction]]
+- [Character fates](../analyses/character-fates.md) · [Theory ranking](../analyses/theory-ranking.md) · [Story prediction](../analyses/story-prediction.md)

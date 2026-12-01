@@ -14,15 +14,15 @@ updated: 2026-11-23
 How the reported runtime moved from early rumor to the locked cut, with the leakers involved.
 
 ## Key takeaways
-- Claim ([[leaker-daniel-richtman]], Jan 21): possibly three hours. Status: **CONTRADICTED** ([[2026-11-22_runtime-formats]]).
+- Claim ([Daniel Richtman](../entities/leaker-daniel-richtman.md), Jan 21): possibly three hours. Status: **CONTRADICTED** ([runtime formats, 2026-11-22](2026-11-22_runtime-formats.md)).
 - THR (Jul 13): 165 minutes at the ticket launch; test cut reported at 2h45–2h50. Status: superseded.
-- Claim ([[leaker-omelete]], Nov 17): 2:29:36 standard, 2:30:55 in Infinity Vision. Status: **VALIDATED**. Joe Russo: "two and a half hours" ([[russo-brothers]]).
-- Claim ([[leaker-cryptic4kqual]], Nov 19): corroborates 2h30; credits to follow. Status: **VALIDATED**.
-- The Infinity Vision extra (about 1m19s) is speculated to be an exclusive tag. Status: **OPEN** ([[cameo-watch]]).
-- WGA credits: McFeely and Waldron, with Reynolds and Jackman under additional material ([[2026-11-12_gizmodo-wga-writing-credits]], [[screenwriters]]).
+- Claim ([Omelete](../entities/leaker-omelete.md), Nov 17): 2:29:36 standard, 2:30:55 in Infinity Vision. Status: **VALIDATED**. Joe Russo: "two and a half hours" ([Russo brothers](../entities/russo-brothers.md)).
+- Claim ([Cryptic4KQual](../entities/leaker-cryptic4kqual.md), Nov 19): corroborates 2h30; credits to follow. Status: **VALIDATED**.
+- The Infinity Vision extra (about 1m19s) is speculated to be an exclusive tag. Status: **OPEN** ([Cameo watch](../analyses/cameo-watch.md)).
+- WGA credits: McFeely and Waldron, with Reynolds and Jackman under additional material ([gizmodo wga writing credits, 2026-11-12](2026-11-12_gizmodo-wga-writing-credits.md), [Screenwriters](../entities/screenwriters.md)).
 
 ## Reliability
-CONFIRMED: Omelete's figure is backed by the filmmakers on record and matches [[2026-11-19_murphys-runtime-omelete]].
+CONFIRMED: Omelete's figure is backed by the filmmakers on record and matches [murphys runtime omelete, 2026-11-19](2026-11-19_murphys-runtime-omelete.md).
 
 ## Related
-- [[production-timeline]] · [[marketing-timeline]] · [[leak-digest]]
+- [Production timeline](../analyses/production-timeline.md) · [Marketing timeline](../analyses/marketing-timeline.md) · [Leak digest](../analyses/leak-digest.md)

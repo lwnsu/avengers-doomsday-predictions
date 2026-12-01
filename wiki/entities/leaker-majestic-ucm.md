@@ -15,11 +15,11 @@ X scooper and aggregator cited in ComingSoon/SuperHeroHype rumor roundups. Also 
 ## Doomsday claims
 | Date | Claim | Status | Source page |
 |---|---|---|---|
-| 2026-03-10 | Olsen, Larson and Parris return for re-recordings | VALIDATED-leaning (Wanda); others OPEN | [[2026-08-28_reshoots-and-additions-timeline]] |
-| 2026-03 | "No survivors" but Doom, who drains Loki and builds Battleworld | OPEN | [[2026-03-24_ending-and-character-fate-rumors]] |
+| 2026-03-10 | Olsen, Larson and Parris return for re-recordings | VALIDATED-leaning (Wanda); others OPEN | [reshoots and additions timeline, 2026-08-28](../sources/2026-08-28_reshoots-and-additions-timeline.md) |
+| 2026-03 | "No survivors" but Doom, who drains Loki and builds Battleworld | OPEN | [ending and character fate rumors, 2026-03-24](../sources/2026-03-24_ending-and-character-fate-rumors.md) |
 
 ## Assessment
 Echoes the dominant outline and adds little that is independently checkable. The early Wanda call looks better since the VisionQuest tag.
 
 ## Related
-- [[leaker-reliability]] · [[leak-digest]] · [[battleworld]] · [[scarlet-witch]] · [[character-fates]]
+- [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Battleworld](../concepts/battleworld.md) · [Scarlet Witch](scarlet-witch.md) · [Character fates](../analyses/character-fates.md)

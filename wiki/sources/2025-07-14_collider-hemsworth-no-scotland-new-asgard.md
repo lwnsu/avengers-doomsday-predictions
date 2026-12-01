@@ -14,14 +14,14 @@ updated: 2026-11-23
 Hemsworth said mid-shoot that the production was not returning to Scotland, where the earlier New Asgard scenes were filmed. The raw capture also checks which filming locations are actually confirmed.
 
 ## Key takeaways
-- Hemsworth: "It doesn't look like we are coming back for Doomsday." Outlets infer no New Asgard location shoot ([[thor]]).
-- Confirmed locations: Pinewood, Shinfield Studios, Windsor Great Park, and the Bahrain desert ([[production-timeline]]).
+- Hemsworth: "It doesn't look like we are coming back for Doomsday." Outlets infer no New Asgard location shoot ([Thor](../entities/thor.md)).
+- Confirmed locations: Pinewood, Shinfield Studios, Windsor Great Park, and the Bahrain desert ([Production timeline](../analyses/production-timeline.md)).
 - IMDb's user-submitted list also names Glasgow, Greenwich and Trilith. No news corroborates these, and Hemsworth contradicts the Scotland entry.
-- Thor's context: reported as the "second lead"; he returns to the warrior mindset of *Infinity War* ([[thor]], [[robert-downey-jr]]).
-- The December 2025 teaser shows Thor praying, with Love asleep ([[marketing-timeline]]).
+- Thor's context: reported as the "second lead"; he returns to the warrior mindset of *Infinity War* ([Thor](../entities/thor.md), [Robert Downey Jr.](../entities/robert-downey-jr.md)).
+- The December 2025 teaser shows Thor praying, with Love asleep ([Marketing timeline](../analyses/marketing-timeline.md)).
 
 ## Reliability
-Hemsworth is on record. The IMDb location entries are unreliable ([[2026-11-23_wikipedia-production-of-doomsday-and-secret-wars]], [[2025-06-06_bracknell-news-windsor-great-park-planning]]).
+Hemsworth is on record. The IMDb location entries are unreliable ([wikipedia production of doomsday and secret wars, 2026-11-23](2026-11-23_wikipedia-production-of-doomsday-and-secret-wars.md), [bracknell news windsor great park planning, 2025-06-06](2025-06-06_bracknell-news-windsor-great-park-planning.md)).
 
 ## Related
-- [[thor]] · [[set-photo-catalog]] · [[production-timeline]]
+- [Thor](../entities/thor.md) · [Set photo catalog](../analyses/set-photo-catalog.md) · [Production timeline](../analyses/production-timeline.md)

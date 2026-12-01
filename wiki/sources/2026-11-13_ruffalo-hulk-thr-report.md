@@ -14,17 +14,17 @@ updated: 2026-11-23
 A report citing THR that Mark Ruffalo returns as Bruce Banner. It follows his January 2026 denial and the *Encore* tag.
 
 ## Key takeaways
-- THR, November 13, 2026: Ruffalo is returning as Banner/Hulk. Fan sites call it "official" ([[bruce-banner]], [[cameo-watch]]).
-- Ruffalo told Empire in January 2026 he wasn't in it, and later joked he was cut for spoiling ([[cast-ledger]]).
-- The *Encore* mid-credits scene shows Doom teleporting the Earth-616 Banner out and saying he is being "collected" ([[endgame-encore]], [[doctor-doom]]).
-- Russos: Banner is "involved in the story" but they "will not confirm nor deny" an appearance ([[russo-brothers]]).
-- Ruffalo also appears in [[spider-man-brand-new-day]].
+- THR, November 13, 2026: Ruffalo is returning as Banner/Hulk. Fan sites call it "official" ([Bruce Banner](../entities/bruce-banner.md), [Cameo watch](../analyses/cameo-watch.md)).
+- Ruffalo told Empire in January 2026 he wasn't in it, and later joked he was cut for spoiling ([Cast ledger](../analyses/cast-ledger.md)).
+- The *Encore* mid-credits scene shows Doom teleporting the Earth-616 Banner out and saying he is being "collected" ([Endgame: Encore](../entities/endgame-encore.md), [Doctor Doom](../entities/doctor-doom.md)).
+- Russos: Banner is "involved in the story" but they "will not confirm nor deny" an appearance ([Russo brothers](../entities/russo-brothers.md)).
+- Ruffalo also appears in [Spider-Man: Brand New Day](../entities/spider-man-brand-new-day.md).
 
 ## Reliability
 - *Encore* scene and Russos' quote: OFFICIAL.
 - THR report: CONFIRMED-level trade claim, but seen here only second-hand.
 - Ruffalo's January denial: superseded.
-- Wikipedia still treats his Doomsday appearance as unconfirmed ([[2026-09-25_wikipedia-endgame-encore-doomsday-footage]], [[2026-11-23_wikipedia-avengers-doomsday-main-article]]).
+- Wikipedia still treats his Doomsday appearance as unconfirmed ([wikipedia endgame encore doomsday footage, 2026-09-25](2026-09-25_wikipedia-endgame-encore-doomsday-footage.md), [wikipedia avengers doomsday main article, 2026-11-23](2026-11-23_wikipedia-avengers-doomsday-main-article.md)).
 
 ## Related
-- [[bruce-banner]] · [[character-fates]] · [[2025-01-22_casting-denials-cumberbatch-johansson-olsen-holland]]
+- [Bruce Banner](../entities/bruce-banner.md) · [Character fates](../analyses/character-fates.md) · [casting denials cumberbatch johansson olsen holland, 2025-01-22](2025-01-22_casting-denials-cumberbatch-johansson-olsen-holland.md)

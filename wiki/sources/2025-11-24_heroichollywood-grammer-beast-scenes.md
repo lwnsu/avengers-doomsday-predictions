@@ -14,13 +14,13 @@ updated: 2026-11-23
 Kelsey Grammer told ET that, unlike his *The Marvels* cameo, he was on set with other heroes this time, and named who Beast works with.
 
 ## Key takeaways
-- Grammer: he and Downey "sort of share a scene" ([[x-men-10005]], [[doctor-doom]]).
-- He worked with Pedro Pascal ("we worked together") ([[fantastic-four]]).
+- Grammer: he and Downey "sort of share a scene" ([X-Men (Earth-10005)](../entities/x-men-10005.md), [Doctor Doom](../entities/doctor-doom.md)).
+- He worked with Pedro Pascal ("we worked together") ([Fantastic Four](../entities/fantastic-four.md)).
 - He says filming was done "in pieces", with characters recording separately.
 - His comment "Pretend you're in hell" was a joke about how Marvel productions look on screen, not a plot hint.
 
 ## Reliability
-The actor is on record. The "filmed in pieces" account matches Cumming's ([[2025-08-21_cumming-nightcrawler-filmed-in-isolation]]).
+The actor is on record. The "filmed in pieces" account matches Cumming's ([cumming nightcrawler filmed in isolation, 2025-08-21](2025-08-21_cumming-nightcrawler-filmed-in-isolation.md)).
 
 ## Related
-- [[x-men-10005]] · [[cast-ledger]]
+- [X-Men (Earth-10005)](../entities/x-men-10005.md) · [Cast ledger](../analyses/cast-ledger.md)
