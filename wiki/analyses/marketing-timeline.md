@@ -2,7 +2,7 @@
 type: analysis
 topic: avengers-doomsday
 tags: [catalog, marketing, official]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 21
 ---
 # Marketing timeline: every official piece, in order
@@ -33,12 +33,25 @@ All items are OFFICIAL. Each row links to its source page, which has the full be
 | 2026-11-18 | MPA rating | PG-13: "violence/action, bloody images, and language" ([mpa rating, 2026-11-18](../sources/2026-11-18_mpa-rating.md)) |
 | 2026-11-22 | Steinfeld chair | Kate Bishop confirmed ([cast additions newton holloway huller steinfeld, 2026-11-22](../sources/2026-11-22_cast-additions-newton-holloway-huller-steinfeld.md)) |
 | **2026-11-23** | **Final trailer, about 3:00** + final Doom poster | Steve's family life; FF recruit him; "consequences"; incursion over NYC; "To me, my X-Men!" ([final trailer, 2026-11-23](../sources/2026-11-23_final-trailer.md)) |
-| 2026-11-30 | Sneak peek (ABC holiday special) | Upcoming |
+| 2026-11-13 | Disney+ "Every Moment" spot | Doom: "Now you must answer to me. For I am Doom." (was RUMOR, now confirmed by 4 outlets) ([disney plus countdown spots and india special look, 2026-11-13](../sources/2026-11-13_disney-plus-countdown-spots-and-india-special-look.md)) |
+| 2026-11-24 | International teaser "kneel before Doom" (Korea) | "You call yourselves heroes?… kneel before Doom"; war council in Steve and Peggy's house; **Steve and Thor walk into Doom's throne room** ([international teaser kneel before doom, 2026-11-24](../sources/2026-11-24_international-teaser-kneel-before-doom.md)) |
+| 2026-11-24 | EW cover story | Joe Russo: Doom turned to "a very dark and ancient magic" after "a tragic loss"; Reed and Doom were university friends ([ew cover story most ambitious project, 2026-11-24](../sources/2026-11-24_ew-cover-story-most-ambitious-project.md)) |
+| 2026-11-25 | EW: Feige on Secret Wars | Secret Wars is set on Battleworld; "If you want spoilers… go look at the comics" ([ew feige secret wars battleworld read the comics, 2026-11-25](../sources/2026-11-25_ew-feige-secret-wars-battleworld-read-the-comics.md)) |
+| 2026-11-25/26 | "Extinction" spot: Magneto vs Doom | Magneto tears at the mask; **scarred skin glimpsed**; green tendrils slam it back. "He is extinction." / "I am Doom!" ([magneto vs doom tv spot, 2026-11-25](../sources/2026-11-25_magneto-vs-doom-tv-spot.md)) |
+| 2026-11-26 | NYT: BND re-release bonus | A scene **cut from** Doomsday plays after Spider-Man: Brand New Day's re-release (Dec 4) ([brand new day encore doomsday bonus scene, 2026-11-26](../sources/2026-11-26_brand-new-day-encore-doomsday-bonus-scene.md)) |
+| 2026-11-27 | Japan "Choices" spot | Doom: "Every choice has consequences." ([japan choices spot every choice has consequences, 2026-11-27](../sources/2026-11-27_japan-choices-spot-every-choice-has-consequences.md)) |
+| 2026-11-27 | Turkish spot | **First Latveria exteriors**: Steve at a memorial reading "Beloved Son — Malachi Von Doom"; red incursion sky; Steve flies with Mjolnir ([turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md)) |
+| 2026-11-30 | Japan 15s spot | Gambit, Thor and Cyclops vs the Sentinels at the X-Mansion ([japan spot thor cyclops gambit sentinels, 2026-11-30](../sources/2026-11-30_japan-spot-thor-cyclops-gambit-sentinels.md)) |
+| 2026-11-30 | ABC Holiday Spectacular | A parks segment (Newton, H.E.R.B.I.E., a costumed Doom) over a trailer montage; **no confirmed new film footage** (single fan description, RUMOR) ([abc holiday spectacular sneak peek, 2026-11-30](../sources/2026-11-30_abc-holiday-spectacular-sneak-peek.md)) |
+| 2026-11-30/12-01 | Steve and Thor vs Doom spot | Combined **gold** lightning; Doom forms a green shield from debris (possibly spliced from two scenes) ([steve thor vs doom spot doom shield, 2026-12-01](../sources/2026-12-01_steve-thor-vs-doom-spot-doom-shield.md)) |
+| 2026-11-30 | SFX: Joe Russo | First image is "the highest stakes you could possibly imagine"; "a reason" there are no films in between ([sfx russo opening highest stakes, 2026-11-30](../sources/2026-11-30_sfx-russo-opening-highest-stakes.md)) |
+| 2026-12-01 | Soundtrack | Sienna Spiro covers "The End of the World", "featured in the film" ([sienna spiro end of the world soundtrack, 2026-12-01](../sources/2026-12-01_sienna-spiro-end-of-the-world-soundtrack.md)) |
+| 2026-12-03 → 12-10 | Global tour fan-footage events (CCXP, Gold Coast, Rome, London, Seoul, Shanghai, Paris); about 15 min shown to press; review embargo reportedly Dec 15 | ([global tour schedule and fan events, 2026-11-27](../sources/2026-11-27_global-tour-schedule-and-fan-events.md)) |
 | 2026-12-14 / 16 / 18 | Premiere (Intuit Dome) / UK / US release | ([runtime formats, 2026-11-22](../sources/2026-11-22_runtime-formats.md)) |
 
 ## What the campaign has kept hidden (signal)
-- **Doom's face.** It is never shown, including in the *First Steps* tag ([Doom's Tony Stark face](../concepts/doom-tony-face.md)).
-- **The ending location and Battleworld.** Nothing beyond the X-Mansion battle is shown.
+- **Doom's face.** Never shown in full. *Update 2026-12-01:* the Magneto spot reveals scarred skin under the mask for a moment, and Evans says RDJ wears the mask "the whole time" ([Doom's Tony Stark face](../concepts/doom-tony-face.md)).
+- **The ending location and Battleworld.** Nothing beyond the X-Mansion battle is shown. *Update 2026-12-01:* Latveria exteriors and the throne-room confrontation have now appeared in international spots, but no third-act battle has.
 - **Doctor Strange, Hulk on screen, Wanda in the film itself, Deadpool/Wolverine, other Spider-Men.** All absent from the footage ([Cameo watch](cameo-watch.md)).
 - **Xavier, Magneto and Loki** are missing from the final "assemble" shot ([final trailer, 2026-11-23](../sources/2026-11-23_final-trailer.md)). Possible signal for [Character fates](character-fates.md).
 - Almost all footage seems to come from the **first two acts**. The 360° assemble shot is the classic third-act tease, but it is still mid-film: it happens at the X-Mansion, and Thor and Doom fight on the same grounds earlier. INFERENCE.

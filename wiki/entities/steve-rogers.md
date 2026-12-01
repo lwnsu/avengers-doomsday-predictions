@@ -2,7 +2,7 @@
 type: entity
 topic: avengers-doomsday
 tags: [character, hero, core]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 12
 ---
 # Steve Rogers (with Peggy Carter and their son)
@@ -24,6 +24,12 @@ Chris Evans returns as Steve, under the codename "Luke Cage" on scripts. Hayley 
 
 ## Leaks and rumors
 See [Leak digest](../analyses/leak-digest.md) and [Character fates](../analyses/character-fates.md).
+
+## Update 2026-12-01
+- Evans: "Steve is just Steve. Steve is not Captain America in this movie". He wants to "hang up the shield… be a father" ([cast press roundup evans mackie hiddleston atwell, 2026-11-24](../sources/2026-11-24_cast-press-roundup-evans-mackie-hiddleston-atwell.md)). Producer Schwartz calls Steve the "primary emotional anchor" ([reddit mss feed digest nov22 dec1, 2026-12-01](../sources/2026-12-01_reddit-mss-feed-digest-nov22-dec1.md)).
+- New spots: Steve and Thor **walk into Doom's throne room** together ([international teaser kneel before doom, 2026-11-24](../sources/2026-11-24_international-teaser-kneel-before-doom.md)). Steve kneels at Malachi von Doom's memorial in Latveria and **flies with Mjolnir** under a red incursion sky ([turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md)). Steve and Thor combine **gold** lightning ([steve thor vs doom spot doom shield, 2026-12-01](../sources/2026-12-01_steve-thor-vs-doom-spot-doom-shield.md)).
+- A war council of 616 heroes is held in what looks like Steve and Peggy's house ([international teaser kneel before doom, 2026-11-24](../sources/2026-11-24_international-teaser-kneel-before-doom.md)). That conflicts with the relocation-to-828 reading. **Conflict:** the house may be on 616 after all, or the council happens after the FF bring the heroes there. See [Open questions](../analyses/open-questions.md).
+- Son and Peggy: "So what do you do?" / "He does what needs to be done." ([turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md))
 
 ## Related
 - [Stolen lives](../concepts/stolen-lives.md) · [Sam Wilson](sam-wilson.md) · [Avengers: Endgame](avengers-endgame.md)

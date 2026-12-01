@@ -2,7 +2,7 @@
 type: analysis
 topic: avengers-doomsday
 tags: [theories, ranking]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 28
 ---
 # Theory ranking
@@ -64,6 +64,24 @@ Ratings: **HIGH** = I'd bet on it; **MED** = coin-flip territory; **LOW** = unli
 3. **Steve's family lives in a branch that must be pruned.** The ending has Steve choose to let his branch go, or Loki "give it back", to stop the collapse. That sets up Old Steve's shield handoff to Sam as something chosen after Doomsday. **MED.**
 4. **Loki's throne is Doom's real target.** Banner, Wanda and Franklin are batteries. Loki's control of the timelines is the steering wheel. Loki leaves the throne to help Steve (Encore) and returns too late, or is overpowered. **MED.**
 5. **Sentry/Void is the third-act wild card.** The gold costume and the Annie Reynolds house scene suggest Bob uses his powers. His Void side could be what lets Doom win, or what costs the heroes the most. **MED-LOW.**
+
+## Update 2026-12-01
+| Theory | Rating | Basis |
+|---|---|---|
+| Doom's lost family is a wife and **son (Malachi)**, not his mother | **HIGH** | Official memorial ([turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md)); kills the Cynthia-tapestry reading (A7 ↓) |
+| At the memorial, Steve learns his relocated life killed Doom's family | **MED-HIGH** | "Every choice has consequences"; dborn1 mechanism ([malachi memorial doom family theories, 2026-11-27](../sources/2026-11-27_malachi-memorial-doom-family-theories.md)) |
+| "Malachi" honours MF DOOM's son King Malachi, who died Dec 18, 2017, nine years to the day before release | MED-HIGH (trivia) | ([malachi memorial doom family theories, 2026-11-27](../sources/2026-11-27_malachi-memorial-doom-family-theories.md)) |
+| Doom is never fully unmasked in the present day | **HIGH** | Evans; Caleb; the validated leak; the Magneto spot ([screenrant ten theories after final trailer, 2026-11-24](../sources/2026-11-24_screenrant-ten-theories-after-final-trailer.md), [magneto vs doom tv spot, 2026-11-25](../sources/2026-11-25_magneto-vs-doom-tv-spot.md)) |
+| Doom's mask is held on by Loki's stolen gold-green power | MED | Leaks have Doom take Loki's power; green is also Doom's own colour ([doom mask loki magic theory, 2026-11-26](../sources/2026-11-26_doom-mask-loki-magic-theory.md)) |
+| Downey's Thanksgiving seating chart: "Invite Bruce?" means Hulk is in the plan; "Boris Catering" means Boris survives; Sam keeps the shield; "Peter" means some Spider-Man | MED-HIGH / MED-HIGH / HIGH / MED | ([rdj thanksgiving seating chart cameo clues, 2026-11-25](../sources/2026-11-25_rdj-thanksgiving-seating-chart-cameo-clues.md)) |
+| Thor charges Mjolnir and Steve fires it (gold lightning) | HIGH | footage ([odinforce mjolnir undead army spot theories, 2026-12-01](../sources/2026-12-01_odinforce-mjolnir-undead-army-spot-theories.md)) |
+| Thor dies passing on his power | LOW-MED | Market fell from 76% to 50% ([odinforce mjolnir undead army spot theories, 2026-12-01](../sources/2026-12-01_odinforce-mjolnir-undead-army-spot-theories.md), [polymarket kalshi doomsday markets, 2026-12-01](../sources/2026-12-01_polymarket-kalshi-doomsday-markets.md)) |
+| Trailer swaps: Doom edited out of the FF's visit to Steve / Yelena replacing Deadpool / Shang-Chi replacing Spider-Man | MED / LOW-MED / LOW | ([cbm hidden characters deadpool yelena swap, 2026-11-29](../sources/2026-11-29_cbm-hidden-characters-deadpool-yelena-swap.md)) |
+| Storm and Rogue died in earlier incursions | MED-HIGH | Russos: "targeted" casting; ScreenCulture leak ([reddit final trailer and press quote threads, 2026-11-23](../sources/2026-11-23_reddit-final-trailer-and-press-quote-threads.md), [screenculture opening scene leak tobey wolverine, 2026-11-25](../sources/2026-11-25_screenculture-opening-scene-leak-tobey-wolverine.md)) |
+| The film "dabbles in" House of M: heroes in false lives at the end | MED | Russos ([reddit mss feed digest nov22 dec1, 2026-12-01](../sources/2026-12-01_reddit-mss-feed-digest-nov22-dec1.md)) |
+| Loki is disguised as Steve | DEBUNKED | (again) |
+
+**Changes to earlier rows:** A2 (lost child, blames time-meddling) is now near-certain. A6 (face withheld, explanation deferred) rises to HIGH. A7 (Cynthia/Hell motive) falls to LOW. C7 (cold open destroys a legacy Earth) rises to HIGH. D6 (Wolverine appears) rises to HIGH and Deadpool to MED-HIGH.
 
 ## Related
 - [Story prediction](story-prediction.md) · [Leak digest](leak-digest.md) · [Open questions](open-questions.md)

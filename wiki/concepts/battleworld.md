@@ -2,7 +2,7 @@
 type: concept
 topic: avengers-doomsday
 tags: [mythology, comics, secret-wars]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 4
 ---
 # Battleworld
@@ -16,6 +16,10 @@ In [Secret Wars (2015)](secret-wars-2015.md), [Doctor Doom](../entities/doctor-d
 
 ## Grade
 INFERENCE. No official material shows or names Battleworld.
+
+## Update 2026-12-01
+- **OFFICIAL:** Feige confirms [Avengers: Secret Wars](../entities/avengers-secret-wars.md) takes place on Battleworld, "this singular planet" ([ew feige secret wars battleworld read the comics, 2026-11-25](../sources/2026-11-25_ew-feige-secret-wars-battleworld-read-the-comics.md)). The question is no longer *whether* but *when* it appears: does Doomsday end on its creation, or does Secret Wars open on it?
+- The Russos say Doomsday "dabbled in" House of M, Wanda's altered reality where heroes live their wished-for lives ([reddit mss feed digest nov22 dec1, 2026-12-01](../sources/2026-12-01_reddit-mss-feed-digest-nov22-dec1.md)). That fits a Battleworld where heroes live new, memory-altered lives, as in the [dborn1](../entities/leaker-dborn1.md) ending ([reddit dborn1 comment live check, 2026-02-27](../sources/2026-02-27_reddit-dborn1-comment-live-check.md)).
 
 ## Related
 - [Secret Wars (2015)](secret-wars-2015.md) · [Incursions](incursions.md) · [Avengers: Secret Wars](../entities/avengers-secret-wars.md)

@@ -2,7 +2,7 @@
 type: analysis
 topic: avengers-doomsday
 tags: [fates, deaths, prediction]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 10
 ---
 # Character fates: who dies?
@@ -31,6 +31,24 @@ Polymarket source: [polymarket who will die in doomsday, 2026-07-02](../sources/
 ## Reading
 - **Mass death is likely, permanent death less so.** If the multiverse collapses (P ≈ 0.75), "everyone dies" is technically true on screen, and Battleworld or Secret Wars can undo it. The deaths that land emotionally will be the **targeted** ones: Loki (the source of the power), Steve's son (the motive), and the Fox X-Men (closure).
 - **Thor and Sam are probably overpriced on Polymarket.** The market seems to price Infinity War nostalgia rather than the cast plan for Secret Wars.
+
+## Update 2026-12-01
+Polymarket "who will die" on Dec 1, against the July capture ([polymarket kalshi doomsday markets, 2026-12-01](../sources/2026-12-01_polymarket-kalshi-doomsday-markets.md)), with the revised wiki numbers (see [Story prediction](story-prediction.md) §4; deltas in §7):
+
+| Character | Wiki Dec 1 | Polymarket Dec 1 | Polymarket July | What moved |
+|---|---|---|---|---|
+| Loki (dies or depowered) | 0.74 | 0.845 | 0.88 | Third-act text; bluemintues reverts to "heart ripped out" |
+| Xavier or Magneto | **0.70** | — | — | "Conscience", the "forgiveness" scene, a "perfect ending", declined Secret Wars |
+| Steve's son | **0.50** | — | — | "Steve watches both Bucky and his son die" (the text whose Magneto beat was validated) |
+| **Bucky** (new) | **0.30** | — | — | Same text; Doom steps on his back ([reddit nopenothill image descriptions, 2026-11-21](../sources/2026-11-21_reddit-nopenothill-image-descriptions.md)) |
+| Thor | 0.20 | **0.495** | 0.76 | Team-up footage; leak has him maimed, not killed |
+| Steve | 0.18 | 0.31 | 0.385 | No leak kills Steve |
+| Sam | 0.12 | 0.625 | 0.68 | Evans: Steve "is not Captain America in this movie" |
+| Ant-Man | 0.20 | 0.53 | 0.435 | — |
+| Spider-Man (any) | 0.40 | 0.485 | 0.605 | Tobey "wiped out" in the cold open (likely undone) |
+| Doom | 0.03 | 0.05 | 0.07 | — |
+
+The market still prices Sam and Ant-Man as likely deaths. The wiki thinks that's overpriced unless the end-of-multiverse "everyone dies" beat counts. Under Polymarket's rules, reversed and multiverse-wide deaths *do* count, which explains part of the gap.
 
 ## Related
 - [Story prediction](story-prediction.md) · [Leak digest](leak-digest.md) · [Cast ledger](cast-ledger.md)

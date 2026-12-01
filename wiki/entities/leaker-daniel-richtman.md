@@ -3,7 +3,7 @@ type: entity
 topic: avengers-doomsday
 tags: [leaker]
 reliability: medium-high
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 # Daniel Richtman (@DanielRPK)
 
@@ -30,6 +30,12 @@ Prolific X/Patreon scooper (DanielRPK). Many claims sit behind his Patreon paywa
 
 ## Assessment
 High volume and mostly right on concrete production details. Early Doomsday calls (Sentinels, Doom's motive, Loki at the house, the third-eye wizard) aged well. His Patreon framing is often vague enough to be hard to falsify. Independence concern: accused in Dec 2025 (unproven) of running [MTTSH](leaker-mttsh.md), so their agreement shouldn't count as two sources.
+
+## Update 2026-12-01
+| Date | Claim | Status | Source |
+|---|---|---|---|
+| 2026-11-27 | Cillian Murphy is not the "real" Doom | VALIDATED | [boris cut cillian moon knight rumor noise, 2026-11-27](../sources/2026-11-27_boris-cut-cillian-moon-knight-rumor-noise.md) |
+| 2026-11-30 | Backs the cold open ("People are gonna be VERY angry") | OPEN | [screenculture opening scene leak tobey wolverine, 2026-11-25](../sources/2026-11-25_screenculture-opening-scene-leak-tobey-wolverine.md) |
 
 ## Related
 - [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [MTTSH](leaker-mttsh.md) · [Doctor Doom](doctor-doom.md) · [Cameo watch](../analyses/cameo-watch.md)

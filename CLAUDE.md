@@ -80,11 +80,18 @@ One-paragraph summary.
 
 Prediction pages live in `analyses/` and are written to be scored later:
 
-- dated `as_of` in frontmatter; never edit a past forecast — supersede it
-  with a new dated section or page and link the two;
-- each forecast is a numbered, falsifiable statement with a probability;
-- a `## Resolution` section is filled after release (hit/miss per item,
-  Brier score) and logged.
+- the page always shows the **current** forecast. Frontmatter has `as_of`
+  (date of the current version), `first_forecast` and `revisions`;
+- on revision, update the story and §4 values in place, and record the delta
+  in a `## Changes` section: one dated subsection per revision listing only
+  what changed (story bullets, scenario table, and `# | forecast | old | new |
+  reason` rows; new items listed as "Added"). Never delete a Changes entry.
+  Any earlier version must be rebuildable from §4 plus the Changes tables;
+  git history is the backstop;
+- each forecast is a numbered, falsifiable statement with a probability; never
+  renumber. New items get the next free number;
+- a `## Resolution` section is filled after release (hit/miss per item, Brier
+  score for the current version and for each earlier version) and logged.
 
 ## Operations
 
@@ -119,3 +126,11 @@ citations, and entities mentioned often without a page. Log findings and fixes.
 - Search order when a page won't open: direct → SOCKS5 proxy
   `socks5h://earflap.fox-banana.ts.net:1080` (curl `--proxy`) → built-in browser.
 - Don't paste whole articles; keep quotes short.
+- **Reddit** blocks curl, the proxy and the in-app browser. Read it in a *visible*
+  Chromium with a throwaway profile and a localhost-only CDP port, then drive it
+  with `tools/cdp.mjs` (`status`, `nav <url>`, `text`, `eval <js>`); see
+  `tools/reddit-feed.js` and `tools/reddit-thread.js`. Launch:
+  `chromium --user-data-dir=<scratch>/reddit-profile --remote-debugging-address=127.0.0.1 --remote-debugging-port=9222 <url>`.
+  Read only: no login, no voting or posting, no stealth patches. The user
+  solves any CAPTCHA. Reddit's `.json` API returns 403 when logged out, so don't
+  work around it; use the rendered pages. Close the browser when done.

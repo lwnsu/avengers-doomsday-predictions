@@ -2,7 +2,7 @@
 type: analysis
 topic: avengers-doomsday
 tags: [catalog, dialogue, official]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 9
 ---
 # Trailer dialogue ledger
@@ -15,6 +15,16 @@ Every plot-relevant line from official material, grouped by who says it. The sou
 - "Let's get started." (as he raises the Sentinels) [final trailer]
 - "Scarlet Witch, awaken. Your power will be mine." [VisionQuest tag → [VisionQuest](../entities/visionquest.md)]
 - "Something's coming… we shall be faced with an unthinkable decision." [July trailer; Deadline credits this to Xavier instead. **Conflict**]
+
+- "You call yourselves heroes? Avengers, Fantastic Four, X-Men?… You shall all kneel before Doom." [Korean intl teaser, 2026-11-24 → [source](../sources/2026-11-24_international-teaser-kneel-before-doom.md)]
+- "Every choice has consequences." [Japan spot, 2026-11-27 → [source](../sources/2026-11-27_japan-choices-spot-every-choice-has-consequences.md)]. This echoes Steve's "consequences" line.
+- "I am Doom!" [Magneto spot] · "Now you must answer to me. For I am Doom." [Disney+ spot; **now confirmed**]
+
+## Magneto
+- About Doom: "He is pain… He is extinction." [[magneto vs doom tv spot, 2026-11-25](../sources/2026-11-25_magneto-vs-doom-tv-spot.md)]
+
+## Steve's family (Turkish spot, 2026-11-27)
+- Son: "So what do you do?" Peggy: "He does what needs to be done." [[turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md)]
 
 ## Sue Storm, about Victor ([Fantastic Four](../entities/fantastic-four.md))
 - "Victor was always the smartest guy in every room… He used to be kind… caring… And then, everything he loved was taken from him… I did not realize that he was broken." [D23]
@@ -57,7 +67,7 @@ Every plot-relevant line from official material, grouped by who says it. The sou
 
 ## Misc
 - Ant-Man's "Captains America" gag with Sam, Steve and John Walker: "I was also Cap, for a minute." [Oct TV spot]
-- "Now you must answer to me" [a Disney+ reel line; single source, RUMOR]
+- "Now you must answer to me" [Disney+ spot; confirmed 2026-12-01, see the Doom section]
 
 ## Reading the lines (INFERENCE)
 - **Thor** is the morale leader who rallies the teams, and **Steve** is the strategic and moral centre. **Sam** is the formal leader but is being sidelined, which is a likely source of friction.

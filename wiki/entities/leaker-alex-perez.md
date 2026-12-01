@@ -3,7 +3,7 @@ type: entity
 topic: avengers-doomsday
 tags: [leaker]
 reliability: medium-high
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 # Alex Perez (The Cosmic Circus, @AlexFromCC)
 
@@ -26,6 +26,12 @@ Editor at The Cosmic Circus. Publishes monthly Discord Q&As and posts on X as @A
 
 ## Assessment
 A careful, hedged insider whose structural claims (Doom's Earth, the Reed–Doom rivalry, the witches) hold up. Hedging makes some claims hard to score, and he occasionally reverses himself. Largely independent of the MTTSH/Richtman cluster.
+
+## Update 2026-12-01
+| Date | Claim | Status | Source |
+|---|---|---|---|
+| 2026-11-24 | A cameo "salad" on the MCU Earth near the final incursion | OPEN | [reddit alex perez doom collects peter parker, 2026-11-29](../sources/2026-11-29_reddit-alex-perez-doom-collects-peter-parker.md) |
+| 2026-11-29 | Doom "stores" heroes, maybe Holland's Peter | OPEN | [reddit alex perez doom collects peter parker, 2026-11-29](../sources/2026-11-29_reddit-alex-perez-doom-collects-peter-parker.md) |
 
 ## Related
 - [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Cameo watch](../analyses/cameo-watch.md) · [Multiverse Earths](../concepts/multiverse-earths.md) · [Doctor Doom](doctor-doom.md)

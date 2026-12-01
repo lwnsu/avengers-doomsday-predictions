@@ -3,7 +3,7 @@ type: entity
 topic: avengers-doomsday
 tags: [leaker]
 reliability: medium-high
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 # Cryptic HD QUALITY (@Cryptic4KQual)
 
@@ -27,6 +27,12 @@ X scooper specializing in runtimes, ratings-board data and trailer contents, wit
 
 ## Assessment
 Excellent on technical and marketing data, more speculative on plot (often flagged as such). Acknowledges misses publicly. Independent of the MTTSH/Richtman cluster.
+
+## Update 2026-12-01
+| Date | Claim | Status | Source |
+|---|---|---|---|
+| 2026-11-26 | 2h30 with credits; 2h17 without | VALIDATED (total) / OPEN (split) | [cryptic runtime credits embargo press footage, 2026-11-26](../sources/2026-11-26_cryptic-runtime-credits-embargo-press-footage.md) |
+| 2026-11-30 | Press will see about 15 minutes | OPEN | [cryptic runtime credits embargo press footage, 2026-11-26](../sources/2026-11-26_cryptic-runtime-credits-embargo-press-footage.md) |
 
 ## Related
 - [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Marketing timeline](../analyses/marketing-timeline.md) · [Trailer dialogue](../analyses/trailer-dialogue.md) · [X-Men (Earth-10005)](x-men-10005.md)

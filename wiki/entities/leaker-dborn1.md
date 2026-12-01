@@ -3,7 +3,7 @@ type: entity
 topic: avengers-doomsday
 tags: [leaker]
 reliability: medium-high
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 # u/dborn1 (Reddit)
 
@@ -24,6 +24,11 @@ Reddit user who posted the "full plot description" as a comment on r/LeaksAndRum
 
 ## Assessment
 An anonymous single post, but endorsed by ComicBookMovie's sources, Campea and Burnett, and every checkable early beat has been validated. It is the root text that most later "full plots" copy, so those copies add no independent weight.
+
+## Update 2026-12-01
+| Date | Claim | Status | Source |
+|---|---|---|---|
+| 2026-12-01 | Live check: comment unedited; the cannon plan is confirmed by a licensed tie-in | VALIDATED (cannons) | [reddit dborn1 comment live check, 2026-02-27](../sources/2026-02-27_reddit-dborn1-comment-live-check.md), [tie in merch cannon fortnite hot toys, 2026-12-01](../sources/2026-12-01_tie-in-merch-cannon-fortnite-hot-toys.md) |
 
 ## Related
 - [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Story prediction](../analyses/story-prediction.md) · [Battleworld](../concepts/battleworld.md) · [Steve Rogers](steve-rogers.md)

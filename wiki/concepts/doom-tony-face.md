@@ -2,7 +2,7 @@
 type: concept
 topic: avengers-doomsday
 tags: [theory, doom, identity]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 7
 ---
 # Why Doom has Tony Stark's face
@@ -33,6 +33,13 @@ The film will treat the face as **meaningful but not literal**. Doom is the man 
 - Probability of any explicit in-universe explanation of the resemblance: **~40%**.
 
 See [Story prediction](../analyses/story-prediction.md).
+
+## Update 2026-12-01
+- Evans (on record): RDJ is "wearing a mask the whole time". Downey: "a lot of it was just the eyes" ([cast press roundup evans mackie hiddleston atwell, 2026-11-24](../sources/2026-11-24_cast-press-roundup-evans-mackie-hiddleston-atwell.md)). Caleb Williams: "he doesnt take it off" ([reddit doom mask evans caleb magneto clip, 2026-11-26](../sources/2026-11-26_reddit-doom-mask-evans-caleb-magneto-clip.md)).
+- The Magneto spot shows **scarred, macerated skin** under the half-torn mask ([magneto vs doom tv spot, 2026-11-25](../sources/2026-11-25_magneto-vs-doom-tv-spot.md)). The film confirms Doom is disfigured. That fits the [dborn1](../entities/leaker-dborn1.md) origin (a failed experiment scarred him; [reddit dborn1 comment live check, 2026-02-27](../sources/2026-02-27_reddit-dborn1-comment-live-check.md)).
+- Leaked **flashback scenes** could show pre-mask Victor ([reddit nopenothill image descriptions, 2026-11-21](../sources/2026-11-21_reddit-nopenothill-image-descriptions.md)). That remains the main route to forecast #5.
+- Russos on the variant question: "You'll have to watch the movie." Downey: "Every one of us is Tony and Victor" ([ew cover story most ambitious project, 2026-11-24](../sources/2026-11-24_ew-cover-story-most-ambitious-project.md)).
+- **Revised read:** a full present-day unmasking now looks unlikely. A face via flashback, or a scarred partial reveal, is the likeliest "yes". The explanation of the resemblance probably waits for Secret Wars. See the revision in [Story prediction](../analyses/story-prediction.md).
 
 ## Related
 - [Doctor Doom](../entities/doctor-doom.md) · [Robert Downey Jr.](../entities/robert-downey-jr.md) · [Stolen lives](stolen-lives.md)

@@ -2,7 +2,7 @@
 type: concept
 topic: avengers-doomsday
 tags: [theme, core-theme, endgame-consequences]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 10
 ---
 # "Stolen lives": the cost of Endgame's happy endings
@@ -31,6 +31,12 @@ Doom's reading is that these were paid for by other universes, possibly his own.
 - Doom does not want revenge on the heroes as such. He wants to **reclaim the stolen life**: rebuild reality so his child lives, at the price of their families ([Battleworld](battleworld.md)).
 - Steve ends up the one who "gives back" his life. He leaves his family in the final trailer, and might lose that timeline altogether ([Steve Rogers](../entities/steve-rogers.md), [Character fates](../analyses/character-fates.md)).
 - Doom uses the heroes' children as leverage or as power sources: [Franklin Richards](../entities/franklin-richards.md), Love, Cassie ([yahoo doom abducting heroes children theory, 2026-09-28](../sources/2026-09-28_yahoo-doom-abducting-heroes-children-theory.md)). MEDIUM-LOW as a full plan.
+
+## Update 2026-12-01
+- Doom now says it outright: **"Every choice has consequences."** It answers Steve's "we didn't know those choices would have consequences" ([japan choices spot every choice has consequences, 2026-11-27](../sources/2026-11-27_japan-choices-spot-every-choice-has-consequences.md)).
+- Downey: Doom wants revenge against "the mechanics that have made every previous Marvel film possible" ([ew cover story most ambitious project, 2026-11-24](../sources/2026-11-24_ew-cover-story-most-ambitious-project.md)). In other words, the time heist, the Blip and the branch lives.
+- Joe Russo calls the theme of all their films "when somebody that you love makes a choice that you can't forgive" ([ew cover story most ambitious project, 2026-11-24](../sources/2026-11-24_ew-cover-story-most-ambitious-project.md)).
+- The dead child has a name: **Malachi Von Doom** ([turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md)). In the Turkish spot Steve kneels at the memorial, the strongest visual link yet between Steve and Doom's loss.
 
 ## Related
 - [Steve Rogers](../entities/steve-rogers.md) · [Doctor Doom](../entities/doctor-doom.md) · [Endgame: Encore](../entities/endgame-encore.md) · [Avengers: Endgame](../entities/avengers-endgame.md) · [Story prediction](../analyses/story-prediction.md)

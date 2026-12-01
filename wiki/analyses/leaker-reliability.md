@@ -2,7 +2,7 @@
 type: analysis
 topic: avengers-doomsday
 tags: [leaks, reliability]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 29
 ---
 # Leaker reliability matrix
@@ -35,6 +35,16 @@ How much weight each source gets in [Story prediction](story-prediction.md). Det
 1. A late-2026 leak about the **third act** outranks a 2025 one, because the ending was rewritten in reshoots ([Production timeline](production-timeline.md)).
 2. MTTSH and DanielRPK agreeing counts as about 1.3 sources, not 2.
 3. Official material that matches a leak's *distinctive* detail (Loki at the Rogers house, "stolen lives") raises that leaker's other unverified claims a notch, but not to OFFICIAL.
+
+## Update 2026-12-01: track-record changes
+- **[u/dborn1](../entities/leaker-dborn1.md):** the cannon plan is validated by a licensed tie-in ([tie in merch cannon fortnite hot toys, 2026-12-01](../sources/2026-12-01_tie-in-merch-cannon-fortnite-hot-toys.md)), and the live text is confirmed unedited ([reddit dborn1 comment live check, 2026-02-27](../sources/2026-02-27_reddit-dborn1-comment-live-check.md)). Weight stays **medium-high**; now the strongest single plot source.
+- **Unattributed third-act text** ([third act leak magneto unmasking validated, 2026-11-27](../sources/2026-11-27_third-act-leak-magneto-unmasking-validated.md)): its distinctive Magneto-mask beat is validated. Raised from unknown to **medium** for its other beats.
+- **[DanielRPK](../entities/leaker-daniel-richtman.md):** the Cillian Murphy debunk was right; the 54-second clip exists, though the BBFC listing came first.
+- **[Cryptic4KQual](../entities/leaker-cryptic4kqual.md):** runtime held up again.
+- **[MTTSH](../entities/leaker-mttsh.md):** posted a troll reaction, so his reaction-type claims are weighted down. His "you'll see him without the mask… not a lot" is partial at best.
+- **[Caleb Williams](../entities/leaker-caleb-williams.md):** "mask stays on" is consistent with Evans. "Holland not in it" is open.
+- **[Alex Perez](../entities/leaker-alex-perez.md):** hedged hints (Doom stores Peter; a cameo "salad"); open.
+- **New sources:** Hablemos de cine (Malachi ✅); ScreenCulture (cold open, ⏳, unproven); NopeNotHill (⏳, unproven).
 
 ## Related
 - [Leak digest](leak-digest.md)

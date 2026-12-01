@@ -4,7 +4,7 @@ topic: avengers-doomsday
 tags: [hub, film, mcu]
 status: open
 release: 2026-12-18
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 # Avengers: Doomsday (hub)
 
@@ -17,11 +17,13 @@ The hub page for the topic. Start with **[Story prediction](../analyses/story-pr
 | Directors | [Russo brothers](../entities/russo-brothers.md) |
 | Writers | Stephen McFeely and Michael Waldron ([Screenwriters](../entities/screenwriters.md)); [Jonathan Hickman](../entities/jonathan-hickman.md) consulting |
 | Villain | [Doctor Doom](../entities/doctor-doom.md) ([Robert Downey Jr.](../entities/robert-downey-jr.md)) |
-| Runtime | About 150 min (2:29:36 standard, 2:30:55 Infinity Vision) ([runtime formats, 2026-11-22](../sources/2026-11-22_runtime-formats.md)) |
-| Rating | PG-13: violence/action, **bloody images**, language ([mpa rating, 2026-11-18](../sources/2026-11-18_mpa-rating.md)) |
+| Runtime | About 150 min (2:29:36 standard, 2:30:55 Infinity Vision); AMC lists 2h31; about 2h17 without credits (Cryptic4KQual) ([mpa bbfc runtime check, 2026-12-01](../sources/2026-12-01_mpa-bbfc-runtime-check.md)) |
+| Rating | PG-13: violence/action, **bloody images**, language. **Verified on filmratings.com** (cert. #56214) ([mpa bbfc runtime check, 2026-12-01](../sources/2026-12-01_mpa-bbfc-runtime-check.md)) |
 | Formats | No US IMAX for about 3 weeks (Dune: Part Three); Disney's "Infinity Vision" label instead |
 | Sequel | [Avengers: Secret Wars](../entities/avengers-secret-wars.md) (Dec 17, 2027) |
-| Composer | Alan Silvestri |
+| Composer | Alan Silvestri (score finished Nov 22). Song: Sienna Spiro, "The End of the World" ([sienna spiro end of the world soundtrack, 2026-12-01](../sources/2026-12-01_sienna-spiro-end-of-the-world-soundtrack.md)) |
+| Box office outlook | US presales $100M+; NRG first read $270M+; BoxOfficePro $370–400M opening, $1.0–1.2B global ([box office tracking nrg boxofficepro presales, 2026-11-25](../sources/2026-11-25_box-office-tracking-nrg-boxofficepro-presales.md)) |
+| Embargo | Reviews reportedly Dec 15, 6 pm ET; about 15 min of footage at tour fan events Dec 3–10 ([global tour schedule and fan events, 2026-11-27](../sources/2026-11-27_global-tour-schedule-and-fan-events.md)) |
 | Setting | 14 months after [Thunderbolts\*](../entities/thunderbolts.md); three universes: 616, 828, 10005 ([Multiverse Earths](../concepts/multiverse-earths.md)) |
 | Official synopsis | "Universes collide… heroes from three distinct universes… on a deadly collision course" ([official synopsis, 2026-07-20](../sources/2026-07-20_official-synopsis.md)) |
 

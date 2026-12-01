@@ -8,7 +8,7 @@ Schema: `CLAUDE.md` · History: [Log](log.md) · Summary: [Overview](overview.md
 - [Avengers: Doomsday](topics/avengers-doomsday.md) — Hub: release facts, a map of every page, raw coverage. Resolves 2026-12-18.
 
 ## Analyses (avengers-doomsday)
-- [Story prediction](analyses/story-prediction.md) — **Main deliverable.** Beat-by-beat predicted plot, alternative endings, 48 scorable forecasts (as of 2026-11-23).
+- [Story prediction](analyses/story-prediction.md) — **Main deliverable.** Current forecast (as of 2026-12-01): beat-by-beat plot, ending scenarios, 54 scorable forecasts; §7 Changes keeps every revision's old values (first forecast 2026-11-23).
 - [Theory ranking](analyses/theory-ranking.md) — Fan and analyst theories rated HIGH to DEBUNKED, plus five of the wiki's own theories.
 - [Character fates](analyses/character-fates.md) — Who dies: the wiki's probabilities next to Polymarket prices.
 - [Cameo watch](analyses/cameo-watch.md) — Probability of each rumored appearance (Wanda, Hulk, Strange, Wolverine, Tobey, Deadpool…).
@@ -104,7 +104,7 @@ Schema: `CLAUDE.md` · History: [Log](log.md) · Summary: [Overview](overview.md
 
 ## Sources
 <!-- auto:sources:start -->
-### official (21)
+### official (39)
 - [Cast chairs livestream (March 2025)](sources/2025-03-26_cast-announcement-livestream.md) · `OFFICIAL` · cast-announcement
 - [Teaser 1: "Steve Rogers will return" (Dec 2025)](sources/2025-12-23_teaser-1-steve-rogers.md) · `OFFICIAL` · trailer
 - [Teaser 2: Thor's prayer (Dec 2025)](sources/2025-12-30_teaser-2-thor.md) · `OFFICIAL` · trailer
@@ -119,6 +119,7 @@ Schema: `CLAUDE.md` · History: [Log](log.md) · Summary: [Overview](overview.md
 - [World Series promo and "Captains America" TV spot (Oct 2026)](sources/2026-10-24_world-series-spot-and-captains-america-tv-spot.md) · `OFFICIAL` · tv-spot
 - [VisionQuest finale tag: Doom revives Wanda](sources/2026-11-10_visionquest-doom-scarlet-witch-tag.md) · `OFFICIAL` · feature
 - [Empire January 2027 issue exclusives](sources/2026-11-12_empire-doomsday-issue-exclusives.md) · `OFFICIAL` · feature
+- [Disney+ countdown spots and the India Special Look (older gaps)](sources/2026-11-13_disney-plus-countdown-spots-and-india-special-look.md) · `OFFICIAL` · tv-spot
 - [Creator and cast statements roundup](sources/2026-11-17_creator-statements-roundup.md) · `OFFICIAL` · interview
 - [MPA rating: PG-13 with "bloody images"](sources/2026-11-18_mpa-rating.md) · `CONFIRMED` · rating
 - [Cast additions after the chairs livestream](sources/2026-11-22_cast-additions-newton-holloway-huller-steinfeld.md) · `MIXED` · cast-announcement
@@ -126,6 +127,23 @@ Schema: `CLAUDE.md` · History: [Log](log.md) · Summary: [Overview](overview.md
 - [Poster catalog and final Doom poster](sources/2026-11-23_final-doom-poster-and-poster-catalog.md) · `OFFICIAL` · poster
 - [Final Trailer (Nov 23, 2026)](sources/2026-11-23_final-trailer.md) · `MIXED` · trailer
 - [Marketing overview and minor spots](sources/2026-11-23_marketing-overview-other-spots.md) · `MIXED` · feature
+- [Cast on record, Nov 2–24: Evans, Downey, Mackie, Hiddleston, Atwell, Liu](sources/2026-11-24_cast-press-roundup-evans-mackie-hiddleston-atwell.md) · `OFFICIAL` · interview
+- [EW cover story: "the most ambitious project we've ever attempted"](sources/2026-11-24_ew-cover-story-most-ambitious-project.md) · `OFFICIAL` · interview
+- [International teaser: "You shall all kneel before Doom" (Disney Korea)](sources/2026-11-24_international-teaser-kneel-before-doom.md) · `OFFICIAL` · tv-spot
+- [Box-office tracking: NRG $270M+, BoxOfficePro $370–400M](sources/2026-11-25_box-office-tracking-nrg-boxofficepro-presales.md) · `CONFIRMED` · box-office
+- [Feige: "If you want spoilers for Doomsday and Secret Wars… look at the comics"](sources/2026-11-25_ew-feige-secret-wars-battleworld-read-the-comics.md) · `OFFICIAL` · interview
+- [Stewart's last day on set; Xavier is "the conscience in the movie"](sources/2026-11-25_ew-stewart-final-day-xavier-conscience.md) · `OFFICIAL` · interview
+- ["Extinction" spot: Magneto tries to unmask Doom](sources/2026-11-25_magneto-vs-doom-tv-spot.md) · `OFFICIAL` · tv-spot
+- [Brand New Day re-release (Dec 4) ends with a scene cut from Doomsday](sources/2026-11-26_brand-new-day-encore-doomsday-bonus-scene.md) · `CONFIRMED` · announcement
+- [Global tour: Las Vegas kickoff and December schedule](sources/2026-11-27_global-tour-schedule-and-fan-events.md) · `MIXED` · press-tour
+- [Japanese "Choices" spot: "Every choice has consequences"](sources/2026-11-27_japan-choices-spot-every-choice-has-consequences.md) · `OFFICIAL` · tv-spot
+- [Turkish spot: Steve in Latveria and the "Malachi Von Doom" memorial](sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md) · `MIXED` · tv-spot
+- [ABC "Holiday Spectacular" sneak peek (Nov 30)](sources/2026-11-30_abc-holiday-spectacular-sneak-peek.md) · `MIXED` · sneak-peek
+- [Japanese 15-second spot: Thor, Cyclops and Gambit vs the Sentinels](sources/2026-11-30_japan-spot-thor-cyclops-gambit-sentinels.md) · `OFFICIAL` · tv-spot
+- [Joe Russo: the first image is "the highest stakes you could possibly imagine"](sources/2026-11-30_sfx-russo-opening-highest-stakes.md) · `OFFICIAL` · interview
+- [Rating and runtime check: MPA cert #56214, BBFC trailers only, 2 h 31 m listings](sources/2026-12-01_mpa-bbfc-runtime-check.md) · `OFFICIAL` · rating
+- [Sienna Spiro covers "The End of the World" for Doomsday](sources/2026-12-01_sienna-spiro-end-of-the-world-soundtrack.md) · `OFFICIAL` · music
+- [International spot: Steve and Thor's combined lightning vs Doom's shield](sources/2026-12-01_steve-thor-vs-doom-spot-doom-shield.md) · `OFFICIAL` · tv-spot
 
 ### production (40)
 - [SDCC 2024: Russos return, title becomes Doomsday, Downey is Doom](sources/2024-07-27_sdcc-2024-rdj-doom-reveal.md) · `OFFICIAL` · production-news
@@ -198,7 +216,7 @@ Schema: `CLAUDE.md` · History: [Log](log.md) · Summary: [Overview](overview.md
 - [Doctor Doom: origin and major comic arcs](sources/unknown_doctor-doom-character-arcs.md) · `MIXED` · comics-summary
 - [Wikipedia: Production of Doomsday and Secret Wars (snapshot)](sources/unknown_wikipedia-production-doomsday-secret-wars.md) · `MIXED` · creator-statement
 
-### leaks (29)
+### leaks (42)
 - [James Mack: 'Invincible Avengers' concept art and X-Mansion battle costumes](sources/2025-06-09_james-mack-concept-art-invincible-avengers.md) · `RUMOR` · concept-art
 - [2025 production-era scoops: Doom hunts Steve; Loki at Steve and Peggy's house](sources/2025-08-13_early-scoops-doom-hunts-steve-set-reports.md) · `CREDIBLE` · rumor
 - [Wrap-gift tote bag shows 28 Doomsday costume designs](sources/2025-09-22_wrap-gift-tote-bag-costume-leak.md) · `CONFIRMED` · merch-leak
@@ -207,6 +225,7 @@ Schema: `CLAUDE.md` · History: [Log](log.md) · Summary: [Overview](overview.md
 - [Fake Funko Pop leak (Steve with Mjolnir, Binary)](sources/2026-01-22_fake-funko-pop-leak-binary.md) · `DEBUNKED` · merch-leak
 - [Late-Feb 2026 scooper teases (Murphy, Cryptic, Campea, Richtman, MTTSH)](sources/2026-02-26_murphy-cryptic-campea-feb-plot-teases.md) · `MIXED` · rumor
 - [The core plot leak: u/dborn1's full outline plus the 'JEREMY' rumors](sources/2026-02-27_dborn1-reddit-full-plot-and-jeremy-rumors.md) · `CREDIBLE` · plot-leak
+- [Core plot leak: live check of the original comment](sources/2026-02-27_reddit-dborn1-comment-live-check.md) · `CREDIBLE` · plot-leak
 - [Ending, death and survival rumors (Mar–Nov 2026)](sources/2026-03-24_ending-and-character-fate-rumors.md) · `RUMOR` · rumor
 - [Doomsday test-screening reports, April–October 2026](sources/2026-04-12_test-screenings-roundup.md) · `MIXED` · test-screening
 - [Footage leaks (Jun 2026 clip, Aug 'footage', Sep '4K movie')](sources/2026-06-14_footage-leaks-and-full-movie-4k-claim.md) · `MIXED` · plot-leak
@@ -227,9 +246,21 @@ Schema: `CLAUDE.md` · History: [Log](log.md) · Summary: [Overview](overview.md
 - [Post-credits and surprise-cameo rumors](sources/2026-10-16_post-credits-and-cameo-rumors.md) · `MIXED` · rumor
 - [Runtime leaks: from '3 hours' to 2:29:36](sources/2026-11-17_runtime-leaks-omelete-cryptic.md) · `CONFIRMED` · credits-leak
 - [Blue Minutes' November 'full plot': meddling Earths, a Doombot decoy](sources/2026-11-19_bluemintues-new-full-plot-incursion-cause.md) · `RUMOR` · plot-leak
+- [Image descriptions: Doom flashbacks, Bucky, "Boris" adjusted](sources/2026-11-21_reddit-nopenothill-image-descriptions.md) · `RUMOR` · rumor
 - [Final trailer vs the leaks: scorecard](sources/2026-11-23_final-trailer-vs-leaks-scorecard.md) · `MIXED` · rumor
+- [The X-Men use Sentinels against other Earths](sources/2026-11-23_reddit-sukunaonfn-x-men-sentinels-attack-other-earths.md) · `RUMOR` · rumor
+- [ScreenCulture's cold-open leak: Tobey vs Wolverine and Deadpool](sources/2026-11-25_screenculture-opening-scene-leak-tobey-wolverine.md) · `MIXED` · plot-leak
+- [Blue Minutes' post-trailer "updated plot"](sources/2026-11-26_bluemintues-updated-plot-post-trailer.md) · `RUMOR` · plot-leak
+- [Runtime without credits, review embargo, press footage, cinema clip](sources/2026-11-26_cryptic-runtime-credits-embargo-press-footage.md) · `CREDIBLE` · credits-leak
+- [Doom's mask: Evans, Caleb Williams and the Magneto clip](sources/2026-11-26_reddit-doom-mask-evans-caleb-magneto-clip.md) · `MIXED` · rumor
+- [Rumor noise, Nov 24 to Dec 1: Boris cut, Moon Knight, Cillian Murphy, a troll reaction](sources/2026-11-27_boris-cut-cillian-moon-knight-rumor-noise.md) · `RUMOR` · rumor
+- [Third-act leak text: the Magneto unmasking matched official footage](sources/2026-11-27_third-act-leak-magneto-unmasking-validated.md) · `MIXED` · plot-leak
+- [Alex Perez: Doom "stores" Peter Parker; cameo "salad"; hidden Earths](sources/2026-11-29_reddit-alex-perez-doom-collects-peter-parker.md) · `RUMOR` · rumor
+- [Prediction markets, Dec 1: deaths, cameos, Rotten Tomatoes, box office](sources/2026-12-01_polymarket-kalshi-doomsday-markets.md) · `RUMOR` · prediction-market
+- [r/MarvelStudiosSpoilers feed, Nov 22 → Dec 1 (live read)](sources/2026-12-01_reddit-mss-feed-digest-nov22-dec1.md) · `MIXED` · rumor
+- [Tie-ins and merch: the incursion cannon, LEGO Fortnite, Hot Toys](sources/2026-12-01_tie-in-merch-cannon-fortnite-hot-toys.md) · `MIXED` · toy-leak
 
-### theories (28)
+### theories (35)
 - [Laughing Place: "Why Steve HAD to return" (early branch theory)](sources/2025-12-24_laughingplace-why-steve-had-to-return.md) · `RUMOR` · fan-theory
 - [CBR: Doom dreamwalks into a Tony Stark body (Reddit theory)](sources/2026-02-20_cbr-dreamwalking-doom-theory.md) · `RUMOR` · fan-theory
 - [Feige: Doomsday and Secret Wars relate "in a very different way"](sources/2026-04-19_cinemablend-feige-doomsday-secret-wars-relation.md) · `MIXED` · creator-hint
@@ -255,7 +286,14 @@ Schema: `CLAUDE.md` · History: [Log](log.md) · Summary: [Overview](overview.md
 - [ComicBookMovie: wild Steve Rogers theories after the final trailer](sources/2026-11-23_comicbookmovie-final-trailer-steve-rogers-theories.md) · `RUMOR` · fan-theory
 - [io9: final-trailer breakdown and theories](sources/2026-11-23_gizmodo-final-trailer-breakdown.md) · `MIXED` · theory-roundup
 - [Nerds of Color: final-trailer theories](sources/2026-11-23_nerdsofcolor-final-trailer-breakdown.md) · `MIXED` · analyst-theory
+- [Reddit theory threads: final trailer, Storm and Rogue, House of M](sources/2026-11-23_reddit-final-trailer-and-press-quote-threads.md) · `RUMOR` · fan-theory
 - [Screen Rant: Loki moved Steve and Peggy to the FF's universe](sources/2026-11-23_screenrant-steve-timeline-loki-earth-828.md) · `MIXED` · analyst-theory
 - [/Film: five final-trailer reveals](sources/2026-11-23_slashfilm-final-trailer-five-reveals.md) · `MIXED` · analyst-theory
 - [Yahoo/Future: Steve "got the bad ending" on Earth-828](sources/2026-11-23_yahoo-steve-bad-ending-earth-828-theory.md) · `RUMOR` · analyst-theory
+- [ScreenRant's ten post-trailer theories, plus ComicBook.com's scorecard](sources/2026-11-24_screenrant-ten-theories-after-final-trailer.md) · `RUMOR` · analyst-theory
+- [Downey's Doom Thanksgiving seating chart: cameo clues](sources/2026-11-25_rdj-thanksgiving-seating-chart-cameo-clues.md) · `MIXED` · fan-theory
+- [Theory: Doom's mask is held on by Loki's stolen power](sources/2026-11-26_doom-mask-loki-magic-theory.md) · `RUMOR` · fan-theory
+- [Doom's family after the Malachi memorial: a validated leak and three theories](sources/2026-11-27_malachi-memorial-doom-family-theories.md) · `MIXED` · analyst-theory
+- [Trailer-deception theories: Doom edited out, Deadpool swapped for Yelena](sources/2026-11-29_cbm-hidden-characters-deadpool-yelena-swap.md) · `RUMOR` · fan-theory
+- [Spot theories, Dec 1: Steve and the Odinforce, an undead army, a Hulk mech](sources/2026-12-01_odinforce-mjolnir-undead-army-spot-theories.md) · `RUMOR` · fan-theory
 <!-- auto:sources:end -->

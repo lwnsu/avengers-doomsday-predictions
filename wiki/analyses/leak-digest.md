@@ -2,7 +2,7 @@
 type: analysis
 topic: avengers-doomsday
 tags: [leaks, rumors, digest]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 29
 ---
 # Leak digest
@@ -65,6 +65,26 @@ Same-thread "JEREMY" additions: Tobey and Wolverine *survive*, the only two who 
 
 ## 6. Test screenings
 Uniformly positive from April to October 2026 ("INFINITY WAR well", "way better than expected" per [Jeff Sneider](../entities/leaker-jeff-sneider.md)). The one negative report came from a parody account ([Havoc Crave](../entities/leaker-havoc-crave.md)). The cut went from 2h45–2h50 down to about 2h30 ([test screenings roundup, 2026-04-12](../sources/2026-04-12_test-screenings-roundup.md)).
+
+## Update 2026-12-01: new leaks after the final trailer
+Status key as above. The live Reddit check confirms the dborn1 text is authentic and unedited ([reddit dborn1 comment live check, 2026-02-27](../sources/2026-02-27_reddit-dborn1-comment-live-check.md)).
+
+| Claim | Claimant, date | Status |
+|---|---|---|
+| **Cold open:** Earth-10005 uses Beast's planet-killer and Magneto's Sentinels on Raimi's New York and New Jersey. Tobey beats Wolverine and Deadpool, then Tobey and Logan are wiped out; Deadpool escapes via a TVA portal. Storm, Jean, Iceman and Rogue died earlier off-screen. | ScreenCulture, Nov 25 ([screenculture opening scene leak tobey wolverine, 2026-11-25](../sources/2026-11-25_screenculture-opening-scene-leak-tobey-wolverine.md)); backed Nov 30 by [DanielRPK](../entities/leaker-daniel-richtman.md) ("VERY angry") and [MTTSH](../entities/leaker-mttsh.md) | ⏳ CREDIBLE core. Matches dborn1 beat 1, the X-Men Sentinels leak ([reddit sukunaonfn x men sentinels attack other earths, 2026-11-23](../sources/2026-11-23_reddit-sukunaonfn-x-men-sentinels-attack-other-earths.md)), Joe Russo's "first image", and the Storm/Rogue absence |
+| The X-Men use Sentinels against other Earths | [SukunaOnFN](../entities/leaker-sukunaonfn.md), Nov 23 ([reddit sukunaonfn x men sentinels attack other earths, 2026-11-23](../sources/2026-11-23_reddit-sukunaonfn-x-men-sentinels-attack-other-earths.md)) | ⏳ consistent with Encore |
+| **Magneto tears off Doom's mask; Doom holds it on with magic** | Unattributed third-act text, relayed Nov 27 ([third act leak magneto unmasking validated, 2026-11-27](../sources/2026-11-27_third-act-leak-magneto-unmasking-validated.md)) | ✅ **VALIDATED** by the official "Extinction" spot ([magneto vs doom tv spot, 2026-11-25](../sources/2026-11-25_magneto-vs-doom-tv-spot.md)) |
+| Same text: Bucky loses his arm and dies; "Steve watches both Bucky and his son die"; Doom rips off Thor's arm; Sentry holds off the two Earths; Jane with Mjolnir; Deadpool brings Star-Lord | same | ⏳; Star-Lord ❌ (Demet) |
+| Doom's son is named Malachi (wife "Valeria") | Hablemos de cine, Oct 21 ([malachi memorial doom family theories, 2026-11-27](../sources/2026-11-27_malachi-memorial-doom-family-theories.md)) | ✅ son validated by the memorial ([turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md)); ⏳ wife |
+| The incursion cannons exist | Monopoly GO! licensed tie-in, Dec 1 ([tie in merch cannon fortnite hot toys, 2026-12-01](../sources/2026-12-01_tie-in-merch-cannon-fortnite-hot-toys.md)) | ✅ **validates dborn1 beat 6** |
+| Doom flashbacks; a witch's identity; "Boris" adjusted, not cut; Doom steps on Bucky's back | NopeNotHill, Nov 21 ([reddit nopenothill image descriptions, 2026-11-21](../sources/2026-11-21_reddit-nopenothill-image-descriptions.md)) | ⏳ |
+| Doom "stores" key heroes, maybe Tom Holland's Peter | [Alex Perez](../entities/leaker-alex-perez.md), Nov 29 ([reddit alex perez doom collects peter parker, 2026-11-29](../sources/2026-11-29_reddit-alex-perez-doom-collects-peter-parker.md)) | ⏳; conflicts with [Caleb Williams](../entities/leaker-caleb-williams.md) ("Holland not in it"). The BND re-release bonus is a scene *cut* from Doomsday ([brand new day encore doomsday bonus scene, 2026-11-26](../sources/2026-11-26_brand-new-day-encore-doomsday-bonus-scene.md)) |
+| The mask never comes off | Caleb Williams; Evans on record ("the whole time") | ⏳ leaning ✅ (scarred glimpse only so far) |
+| Fourth plot version: Loki's heart ripped out again; wife "Valeria"; Ultimate Annihilator destroys 10005; Doom stabs James | [@bluemintues](../entities/leaker-bluemintues.md), Nov 26 ([bluemintues updated plot post trailer, 2026-11-26](../sources/2026-11-26_bluemintues-updated-plot-post-trailer.md)) | ⏳ low; James at "10–11" ❌ |
+| Runtime 2h30, **2h17 without credits**; about 15 min shown to press; reviews Dec 15 | [Cryptic4KQual](../entities/leaker-cryptic4kqual.md) and others ([cryptic runtime credits embargo press footage, 2026-11-26](../sources/2026-11-26_cryptic-runtime-credits-embargo-press-footage.md)) | ✅ total runtime (AMC 2h31); ⏳ rest |
+| "Boris is cut"; Cillian Murphy is the real Doom; Moon Knight fights Doombots; a negative reaction post | assorted ([boris cut cillian moon knight rumor noise, 2026-11-27](../sources/2026-11-27_boris-cut-cillian-moon-knight-rumor-noise.md)) | Boris cut **leaning ❌** (Downey's chart says "Boris Catering"); Cillian **DEBUNKED**; MTTSH reaction post was **trolling** |
+
+**Net effect:** the dborn1 skeleton now has two more validated beats (the cannons and Doom's scarring). The validated third-act text strengthens the two darkest beats: the son's death and Bucky's.
 
 ## Related
 - [Leaker reliability](leaker-reliability.md) · [Story prediction](story-prediction.md) · [final trailer vs leaks scorecard, 2026-11-23](../sources/2026-11-23_final-trailer-vs-leaks-scorecard.md) · [endgame encore leaks validated, 2026-09-23](../sources/2026-09-23_endgame-encore-leaks-validated.md)

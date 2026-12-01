@@ -2,7 +2,7 @@
 type: entity
 topic: avengers-doomsday
 tags: [character, team, earth-828]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 9
 ---
 # The Fantastic Four (Earth-828)
@@ -23,6 +23,12 @@ Pedro Pascal (Reed Richards), Vanessa Kirby (Sue Storm), Joseph Quinn (Johnny St
 - The FF are **messengers and experts on Doom**. They know him, they came through the incursion, and they recruit Steve.
 - Their Earth is under attack, maybe already lost. The World Series attack and Sue and Johnny's embrace with fireballs behind them both suggest it ([Theory ranking](../analyses/theory-ranking.md)).
 - Reed and Doom's real reckoning is probably held for [Avengers: Secret Wars](avengers-secret-wars.md) ([Secret Wars (2015)](../concepts/secret-wars-2015.md)).
+
+## Update 2026-12-01
+- Producer Schwartz: Sue's journey will "reveal surprising new aspects of her character and her powers" ([reddit mss feed digest nov22 dec1, 2026-12-01](../sources/2026-12-01_reddit-mss-feed-digest-nov22-dec1.md)).
+- Joe Russo: Reed and Victor were **university friends**; their "love and respect… is critical"; Sue is "more cautious about Doom" ([ew cover story most ambitious project, 2026-11-24](../sources/2026-11-24_ew-cover-story-most-ambitious-project.md)). This supports Doom posing as an ally at first (forecast #9).
+- The Turkish spot has Johnny blasting a device in the waters off New York ([turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md)). It could be one of the leak's "cannons" ([Leak digest](../analyses/leak-digest.md)).
+- **Leak:** the Thing and Johnny are among the "defeated" heroes outside Doom's castle ([reddit nopenothill image descriptions, 2026-11-21](../sources/2026-11-21_reddit-nopenothill-image-descriptions.md)).
 
 ## Related
 - [Doctor Doom](doctor-doom.md) · [Multiverse Earths](../concepts/multiverse-earths.md)

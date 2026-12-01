@@ -3,7 +3,7 @@ type: entity
 topic: avengers-doomsday
 tags: [leaker]
 reliability: low-medium
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 # SukunaOnFN (X; multiple numbered accounts)
 
@@ -21,6 +21,11 @@ X account (SukunaOnFN, SukunaOnFN1, SukunaOnFN3) posting leaked images and short
 
 ## Assessment
 Amplifies others' leaks with some original images. Nothing distinctive has been validated yet.
+
+## Update 2026-12-01
+| Date | Claim | Status | Source |
+|---|---|---|---|
+| 2026-11-23 | The X-Men use Sentinels against other Earths and Tobey's universe | OPEN | [reddit sukunaonfn x men sentinels attack other earths, 2026-11-23](../sources/2026-11-23_reddit-sukunaonfn-x-men-sentinels-attack-other-earths.md) |
 
 ## Related
 - [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Loki](loki.md) · [Set photo catalog](../analyses/set-photo-catalog.md)

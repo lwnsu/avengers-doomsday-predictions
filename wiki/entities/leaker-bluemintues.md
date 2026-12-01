@@ -3,7 +3,7 @@ type: entity
 topic: avengers-doomsday
 tags: [leaker]
 reliability: low
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 # Blue Minutes (@bluemintues)
 
@@ -25,6 +25,11 @@ X account posting long "full plot" threads and alleged footage. Its posts reache
 
 ## Assessment
 An aggregator that embellishes the [u/dborn1](leaker-dborn1.md) skeleton and reuses others' scoops (for example Murphy's witch list), with no visible source of its own. Self-contradiction and AI-styled footage make it unreliable even when individual beats land.
+
+## Update 2026-12-01
+| Date | Claim | Status | Source |
+|---|---|---|---|
+| 2026-11-26 | Fourth plot version (Loki's heart; "Valeria"; Ultimate Annihilator) | OPEN; James's age CONTRADICTED | [bluemintues updated plot post trailer, 2026-11-26](../sources/2026-11-26_bluemintues-updated-plot-post-trailer.md) |
 
 ## Related
 - [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [u/dborn1](leaker-dborn1.md) · [Character fates](../analyses/character-fates.md) · [Theory ranking](../analyses/theory-ranking.md)

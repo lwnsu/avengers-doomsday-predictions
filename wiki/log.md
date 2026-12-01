@@ -45,3 +45,24 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] operation | descript
 - Earlier log entries were converted too. This changes link syntax only, not content, so the log stays append-only in substance. Raw files had no wikilinks and are untouched.
 - `CLAUDE.md` documents the new link rule. `tools/lint.py` now checks relative paths and flags stray `[[wikilinks]]`. `tools/build_index.py` emits markdown links with escaped titles.
 - Verified with a CommonMark renderer (tables enabled): all 3,357 internal links render as anchors. Lint: 0 problems.
+
+## [2026-12-01] ingest | Avengers: Doomsday — week after the final trailer (41 raw)
+- **Official (18):** the international "kneel before Doom" teaser; the Magneto vs Doom "Extinction" spot (scarred face glimpsed); the Japanese "Choices" spot; the Turkish spot (Latveria, "Beloved Son — Malachi Von Doom" memorial); Japanese Sentinel and Steve+Thor spots; the ABC Holiday Spectacular (a parks segment, no confirmed new footage); the EW cover story; Feige on Secret Wars and Battleworld; the Stewart tributes; SFX/Joe Russo on the opening; the BND re-release bonus scene (cut from Doomsday); the global tour; box-office tracking; MPA rating verified on filmratings.com; the Sienna Spiro song.
+- **Leaks, theories, markets (13):** ScreenCulture's cold open (backed by DanielRPK and MTTSH); the unattributed third-act text (Magneto-mask beat validated); bluemintues' fourth version; Cryptic's runtime and embargo; rumor noise (Boris cut, Cillian, Moon Knight); tie-ins (Monopoly GO! cannons validate dborn1 beat 6); Polymarket and Kalshi prices; six theory roundups.
+- **Reddit, read live (7):** first direct read. A visible Chromium driven over CDP (`tools/cdp.mjs`) with a throwaway profile, read-only, no login, no CAPTCHA appeared. Captured the r/MarvelStudiosSpoilers feed (Nov 22 → Dec 1, 102 posts), the NopeNotHill, SukunaOnFN and Perez leak threads, the mask threads, and theory threads. **Verified the u/dborn1 comment live: unedited.**
+- Updated: [Marketing timeline](analyses/marketing-timeline.md), [Trailer dialogue](analyses/trailer-dialogue.md), [Leak digest](analyses/leak-digest.md), [Leaker reliability](analyses/leaker-reliability.md), [Theory ranking](analyses/theory-ranking.md), [Character fates](analyses/character-fates.md), [Cameo watch](analyses/cameo-watch.md), [Open questions](analyses/open-questions.md), the hub, 12 entity/concept pages, and 8 leaker pages (dated "Update 2026-12-01" sections).
+
+## [2026-12-01] predict | Avengers: Doomsday — revision 1
+- Added [Story prediction §7](analyses/story-prediction.md#7-changes). The Nov 23 forecasts (§1–§4) are kept unchanged. *(Anchor updated 2026-12-02 after the page merge, see below.)*
+- Big moves: #5 face shown 0.75→0.50; #11 cold-open incursion 0.60→0.80; #25 Xavier or Magneto dies 0.60→0.70; #36 Tobey 0.60→0.80; #37 Wolverine 0.65→0.82; #38 Deadpool 0.50→0.68; #3 loss tied to Steve 0.65→0.75; #1 Doom from 828 0.80→0.90.
+- Scenarios: A 50% / B 30% / C 14% / D 6% (Doom ends on top 0.80).
+- New forecasts #49–#54: Malachi named, Bucky dies, Xavier dies, Doom flashbacks, cannon plan, new Sue power.
+
+## [2026-12-01] schema | Reddit research method
+- `CLAUDE.md` research notes now describe the visible-Chromium + CDP route for Reddit, with its limits: read-only, no login, no stealth, the user solves any CAPTCHA, the logged-out `.json` 403 is respected. Added `tools/cdp.mjs`, `tools/reddit-feed.js`, `tools/reddit-thread.js`.
+
+## [2026-12-02] schema | Story prediction merged into a single current forecast
+- At the user's request, [Story prediction](analyses/story-prediction.md) now shows one current forecast (as of 2026-12-01) instead of the Nov 23 sections plus a separate revision. The Dec 1 story changes, scenarios and probabilities are merged into §1–§4. New items #49–#54 sit in their categories. Forecast #5's criterion is clarified in place.
+- §7 is now **Changes**: a dated subsection per revision listing only what changed (37 changed forecasts with old → new and reason, scenario deltas, 6 added items).
+- Verified by script: all 54 forecasts are present, and rebuilding from §4 plus §7 reproduces the Nov 23 forecast exactly (it also matches commit `853747f`).
+- `CLAUDE.md` Predictions rules are updated to this convention (current forecast in place, deltas in Changes, never renumber, score every version). Links to the old `#7-revision-2026-12-01` anchor were updated in the overview, index, log and character-fates pages.

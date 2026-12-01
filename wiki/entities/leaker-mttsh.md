@@ -3,7 +3,7 @@ type: entity
 topic: avengers-doomsday
 tags: [leaker]
 reliability: medium
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 # MyTimeToShineHello (@MyTimeToShineH, MTTSH)
 
@@ -29,6 +29,12 @@ X scooper and aggregator who mixes original scoops with relays of others' leaks,
 
 ## Assessment
 Strong on marketing beats and the core Doom/Steve premise, weak at vetting merch and AI material. Independence concern: accused in Dec 2025 (unproven) of being the same person as [Daniel Richtman](leaker-daniel-richtman.md). Treat MTTSH and DanielRPK as one source when they agree.
+
+## Update 2026-12-01
+| Date | Claim | Status | Source |
+|---|---|---|---|
+| 2026-11-30 | Backs the cold-open leak | OPEN | [screenculture opening scene leak tobey wolverine, 2026-11-25](../sources/2026-11-25_screenculture-opening-scene-leak-tobey-wolverine.md) |
+| late Nov | Negative "reaction" post | Troll (weights reaction claims down) | [boris cut cillian moon knight rumor noise, 2026-11-27](../sources/2026-11-27_boris-cut-cillian-moon-knight-rumor-noise.md) |
 
 ## Related
 - [Leaker reliability](../analyses/leaker-reliability.md) · [Leak digest](../analyses/leak-digest.md) · [Daniel Richtman](leaker-daniel-richtman.md) · [Steve Rogers](steve-rogers.md) · [Cameo watch](../analyses/cameo-watch.md)

@@ -2,7 +2,7 @@
 type: analysis
 topic: avengers-doomsday
 tags: [open-questions, research-gaps]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 0
 ---
 # Open questions and research gaps
@@ -21,15 +21,20 @@ Things the wiki can't resolve yet. Each is a target for the next ingest.
 9. **What is the Madripoor set for?** → [Set photo catalog](set-photo-catalog.md)
 10. **Who are the purple and green witches?** → [Latverian witches](../entities/latverian-witches.md)
 
+11. **Where is the Rogers house?** A war council of 616 heroes is held there in the Korean teaser ([international teaser kneel before doom, 2026-11-24](../sources/2026-11-24_international-teaser-kneel-before-doom.md)). Was the family on 828 (leak) or on a 616 branch?
+12. **Who is Malachi's mother**, and is the "tragic loss" one incident or two? ([turkish spot latveria malachi memorial, 2026-11-27](../sources/2026-11-27_turkish-spot-latveria-malachi-memorial.md))
+13. **What is the Doomsday scene cut into the BND re-release?** Doom and Peter? ([brand new day encore doomsday bonus scene, 2026-11-26](../sources/2026-11-26_brand-new-day-encore-doomsday-bonus-scene.md))
+14. **Does the face appear via flashback?** Evans says the mask stays on "the whole time" ([cast press roundup evans mackie hiddleston atwell, 2026-11-24](../sources/2026-11-24_cast-press-roundup-evans-mackie-hiddleston-atwell.md)).
+
 ## Sources not yet captured
-- Reddit threads directly. Every agent hit Reddit's anti-bot block; they used Arctic Shift archives and press relays instead.
+- ~~Reddit threads directly.~~ **Resolved 2026-12-01:** read live in a normal browser session ([reddit mss feed digest nov22 dec1, 2026-12-01](../sources/2026-12-01_reddit-mss-feed-digest-nov22-dec1.md)); the dborn1 comment verified unedited ([reddit dborn1 comment live check, 2026-02-27](../sources/2026-02-27_reddit-dborn1-comment-live-check.md)).
 - Puck / Matt Belloni's reporting on reshoots and CinemaCon (paywalled).
 - Variety and Deadline full texts (tollbit paywall; snippets or syndication only).
-- The Nov 30 ABC sneak peek; premiere reactions (Dec 14); review embargo.
+- ~~The Nov 30 ABC sneak peek~~ (a parks segment; no confirmed new film footage, [abc holiday spectacular sneak peek, 2026-11-30](../sources/2026-11-30_abc-holiday-spectacular-sneak-peek.md)). Still to come: tour fan-footage reactions (Dec 3–10), premiere reactions (Dec 14), the review embargo (Dec 15), and the BND re-release bonus scene (Dec 4).
 - Any official novelization or art book. "From Endgame to Doomsday" was only partially captured.
 
 ## Data-quality flags
-- **MPA rating:** the official-marketing pass graded it CONFIRMED, while the production pass saw it only via Movie Insider. Verify against filmratings.com ([mpa rating, 2026-11-18](../sources/2026-11-18_mpa-rating.md)).
+- ~~**MPA rating:** verify against filmratings.com~~ **Resolved 2026-12-01:** PG-13 verified on filmratings.com ([mpa bbfc runtime check, 2026-12-01](../sources/2026-12-01_mpa-bbfc-runtime-check.md)).
 - **Who speaks "Something's coming…" in the July trailer:** Doom or Xavier ([Trailer dialogue](trailer-dialogue.md)).
 - **The Russian Telegram description of an unmasked RDJ in the July trailer:** not reflected in the official-trailer breakdowns ([trailer description leaks russian telegram, 2026-07-12](../sources/2026-07-12_trailer-description-leaks-russian-telegram.md)).
 

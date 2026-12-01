@@ -2,7 +2,7 @@
 type: entity
 topic: avengers-doomsday
 tags: [character, villain-side]
-updated: 2026-11-23
+updated: 2026-12-01
 sources: 6
 ---
 # The Latverian witches (and "Boris")
@@ -21,6 +21,10 @@ Sources: [denofgeek latverian witches identities, 2026-11-11](../sources/2026-11
 
 ## Inference
 The witches are the MCU's version of Hickman's **Black Swans**: powerful beings from dead or dying worlds who serve the one man with a plan. "Submitted willingly" fits survivors of incursions. Expect few or no unmaskings in Doomsday.
+
+## Update 2026-12-01
+- Joe Russo: the witches are "an extension of that world" (Doom's dark magic and Latveria), with a history "from the books" and "a surprise" ([ew cover story most ambitious project, 2026-11-24](../sources/2026-11-24_ew-cover-story-most-ambitious-project.md)). Comics-Doom's mother Cynthia was a witch, which may be the "from the books" part.
+- **Leak:** "Boris" is **not cut**, but his scenes were adjusted. One witch's identity was described but not relayed ([reddit nopenothill image descriptions, 2026-11-21](../sources/2026-11-21_reddit-nopenothill-image-descriptions.md)).
 
 ## Related
 - [Doctor Doom](doctor-doom.md) · [Battleworld](../concepts/battleworld.md)
